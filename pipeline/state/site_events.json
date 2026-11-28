@@ -5373,5 +5373,72 @@
   "mine_id": "4503550",
   "name": "Portable 1",
   "state": "WA"
+ },
+ "ramp:1519561:2026Q3": {
+  "id": "ramp:1519561:2026Q3",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "ramp_up",
+  "trend": 36.4,
+  "employees": 19,
+  "date": "2026-09-30",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1519561",
+  "name": "Grand Rivers Quarry 1373",
+  "state": "KY"
+ },
+ "status:4000030:Active:2026-11-24": {
+  "id": "status:4000030:Active:2026-11-24",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-11-24",
+  "company": "Rogers Group",
+  "mine_id": "4000030",
+  "name": "HILLSDALE QUARRY",
+  "state": "TN"
+ },
+ "new:4000030": {
+  "id": "new:4000030",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "new_site",
+  "status": "Active",
+  "date": "2026-11-24",
+  "company": "Rogers Group",
+  "mine_id": "4000030",
+  "name": "HILLSDALE QUARRY",
+  "state": "TN"
+ },
+ "controller:4101043:2026-10-28": {
+  "id": "controller:4101043:2026-10-28",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "controller_change",
+  "controller": "CRH PLC",
+  "date": "2026-10-28",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4101043",
+  "name": "Belton Plant 1154",
+  "state": "TX"
+ },
+ "controller:4102965:2026-10-28": {
+  "id": "controller:4102965:2026-10-28",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "controller_change",
+  "controller": "CRH PLC",
+  "date": "2026-10-28",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4102965",
+  "name": "CLEBURNE BASE #299",
+  "state": "TX"
+ },
+ "status:4300589:Temporarily Idled:2026-11-20": {
+  "id": "status:4300589:Temporarily Idled:2026-11-20",
+  "first_seen": "2026-11-28T19:29:09+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-20",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4300589",
+  "name": "Portable Power Screen 01631",
+  "state": "VT"
  }
 }
