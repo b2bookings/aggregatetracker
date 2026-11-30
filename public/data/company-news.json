@@ -29,6 +29,10 @@
     {
      "url": "https://in.investing.com/news/stock-market-news/crh-acquires-oregon-quarry-operators-for-pacific-northwest-expansion-93CH-5691720",
      "publisher": "Investing.com India"
+    },
+    {
+     "url": "https://cwgrp.com/bmweeknew/materials-news/aggregates/crh-expands-oregon-aggregates",
+     "publisher": "CW Group"
     }
    ]
   },
@@ -156,6 +160,20 @@
  ],
  "Vulcan Materials": [
   {
+   "headline": "Knox County BZA upholds zoning approval for Vulcan Materials quarry expansion",
+   "date": "2026-11-19",
+   "summary": "The Knox County Board of Zoning Appeals denied an appeal by a local citizens group, upholding use-on-review approval for Vulcan Materials' proposed quarry expansion east of Graybill Road. Vulcan agreed to operational commitments including blast caps and a road realignment, though representatives noted active expansion work remains several years away.",
+   "sales_angle": "Connect with Vulcan's Southeast regional team to monitor site planning and position contract earthmoving and overburden services ahead of eventual quarry development.",
+   "signal_type": "expansion",
+   "strength": 3,
+   "verified": true,
+   "needs_source_check": false,
+   "source": "https://app.govly.com/public/meetings/130710",
+   "publisher": "Govly",
+   "found_by": "research",
+   "first_seen": "2026-11-30T23:13:07+00:00"
+  },
+  {
    "headline": "Vulcan Materials completes bolt-on acquisitions in southern Ohio and Tennessee",
    "date": "2026-10-29",
    "summary": "In its Q3 2026 results, Vulcan Materials announced the completion of two bolt-on acquisitions during the third quarter to expand into southern Ohio and bolster its aggregates footprint in Tennessee. The company also invested $174 million in capital expenditures for maintenance and growth projects during the quarter.",
@@ -235,7 +253,13 @@
    "source": "https://www.bizjournals.com/memphis/news/2026/10/27/amrizes-10m-cement-expansion-presidents-island.html",
    "publisher": "The Business Journals",
    "found_by": "news",
-   "first_seen": "2026-10-28T01:52:41+00:00"
+   "first_seen": "2026-10-28T01:52:41+00:00",
+   "also_reported_by": [
+    {
+     "url": "https://www.amrize.com/us/en/media/newsroom/amrize-expands-memphis-terminal-for-american-made-cement.html",
+     "publisher": "Amrize"
+    }
+   ]
   },
   {
    "headline": "$900M 2026 capex program; PB Materials and Rapid Redi-Mix acquisitions",
