@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:43:37+00:00",
+ "generated_at": "2026-12-02T12:49:31+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
@@ -1379,7 +1379,7 @@
    ],
    "first_flagged": "2026-10-19T16:56:10+00:00",
    "latest_signal_at": "2026-12-02T08:43:37+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Titan America",
