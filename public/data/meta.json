@@ -1,10 +1,10 @@
 {
- "priority_generated_at": "2026-12-03T17:02:13+00:00",
+ "priority_generated_at": "2026-12-04T09:54:54+00:00",
  "latest_quarter": "2026 Q3",
  "msha_refreshed_at": "2026-11-28T19:29:10+00:00",
  "site_count": 1328,
  "research_ran_at": "2026-11-30T23:13:07+00:00",
- "news_scanned_at": "2026-12-03T16:59:47+00:00",
- "last_run_cost_usd": 0.1723,
- "month_cost_usd": 0.92
+ "news_scanned_at": "2026-12-04T09:53:14+00:00",
+ "last_run_cost_usd": 0.1417,
+ "month_cost_usd": 1.06
 }
