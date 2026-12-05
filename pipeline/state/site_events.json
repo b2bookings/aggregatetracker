@@ -5440,5 +5440,138 @@
   "mine_id": "4300589",
   "name": "Portable Power Screen 01631",
   "state": "VT"
+ },
+ "status:405987:Active:2026-11-30": {
+  "id": "status:405987:Active:2026-11-30",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-11-30",
+  "company": "Vulcan Materials",
+  "mine_id": "405987",
+  "name": "Cupertino Quarry",
+  "state": "CA"
+ },
+ "status:801414:Abandoned:2026-11-18": {
+  "id": "status:801414:Abandoned:2026-11-18",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-11-18",
+  "company": "Vulcan Materials",
+  "mine_id": "801414",
+  "name": "KEYSTONE SALES YARD",
+  "state": "FL"
+ },
+ "status:1700605:Temporarily Idled:2026-11-23": {
+  "id": "status:1700605:Temporarily Idled:2026-11-23",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-23",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1700605",
+  "name": "Keller Pit C625",
+  "state": "ME"
+ },
+ "status:1700681:Temporarily Idled:2026-11-23": {
+  "id": "status:1700681:Temporarily Idled:2026-11-23",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-23",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1700681",
+  "name": "Manzer Pit",
+  "state": "ME"
+ },
+ "status:1700959:Temporarily Idled:2026-11-25": {
+  "id": "status:1700959:Temporarily Idled:2026-11-25",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-25",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1700959",
+  "name": "Varney Mill C641",
+  "state": "ME"
+ },
+ "status:2301928:Active:2026-12-03": {
+  "id": "status:2301928:Active:2026-12-03",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-03",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2301928",
+  "name": "Conco Quarries-Marshfield",
+  "state": "MO"
+ },
+ "status:2700192:Temporarily Idled:2026-11-20": {
+  "id": "status:2700192:Temporarily Idled:2026-11-20",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-20",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2700192",
+  "name": "Hooksett Crushed Stone C607",
+  "state": "NH"
+ },
+ "new:3000074": {
+  "id": "new:3000074",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "new_site",
+  "status": "Intermittent",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3000074",
+  "name": "Tomkins Cove Quarry",
+  "state": "NY"
+ },
+ "slowdown:3610213:2026Q3": {
+  "id": "slowdown:3610213:2026Q3",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "slowdown",
+  "trend": -49.2,
+  "employees": 8,
+  "date": "2026-09-30",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3610213",
+  "name": "Summit Quarry",
+  "state": "PA"
+ },
+ "status:4202397:Abandoned:2026-11-30": {
+  "id": "status:4202397:Abandoned:2026-11-30",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-11-30",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4202397",
+  "name": "Staker Parson Fast Pack",
+  "state": "UT"
+ },
+ "status:4300113:Temporarily Idled:2026-11-23": {
+  "id": "status:4300113:Temporarily Idled:2026-11-23",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-11-23",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4300113",
+  "name": "GUILDHALL SAND & GRAVEL",
+  "state": "VT"
+ },
+ "new:4501227": {
+  "id": "new:4501227",
+  "first_seen": "2026-12-05T19:49:16+00:00",
+  "type": "new_site",
+  "status": "Intermittent",
+  "date": "2026-11-25",
+  "company": "Heidelberg Materials",
+  "mine_id": "4501227",
+  "name": "Cadman Black Diamond",
+  "state": "WA"
  }
 }
