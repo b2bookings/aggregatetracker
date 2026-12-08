@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T00:28:44+00:00",
+ "generated_at": "2026-12-08T03:55:13+00:00",
  "accounts": [
   {
    "company": "Vulcan Materials",
-   "score": 131.2,
+   "score": 146.7,
    "flagged_site_count": 21,
    "sites": [
     {
@@ -179,6 +179,16 @@
    ],
    "company_news": [
     {
+     "id": "cnews:https://www.dailytrib.com/2026/12/07/burnet-group-challenges-state-agency-on-quarrys-air-quality-permit/",
+     "type": "company_news",
+     "text": "Citizen group challenges air permit for Vulcan's planned Burnet County quarry",
+     "date": "2026-12-07",
+     "points": 15.5,
+     "source": "https://www.dailytrib.com/2026/12/07/burnet-group-challenges-state-agency-on-quarrys-air-quality-permit/",
+     "sales_angle": "Track the outcome of the contested permit timeline to pitch site development and overburden removal support when construction clears regulatory hurdles.",
+     "first_flagged": "2026-12-08T03:55:13+00:00"
+    },
+    {
      "id": "cnews:https://app.govly.com/public/meetings/130710",
      "type": "company_news",
      "text": "Knox County BZA upholds zoning approval for Vulcan Materials quarry expansion",
@@ -217,21 +227,11 @@
      "source": "https://www.gurufocus.com/news/9138308/vulcan-materials-vmc-announces-retirement-of-senior-vp-david-p-clement",
      "sales_angle": "Reach out to Vulcan's operations leadership to maintain contact and introduce outsourced mining services as procurement and operational support leadership transitions.",
      "first_flagged": "2026-10-23T15:44:20+00:00"
-    },
-    {
-     "id": "cnews:https://www.aggbusiness.com/vulcan-materials-acquires-kentucky-quarry-from-greystone-client-hilltop-stone/",
-     "type": "company_news",
-     "text": "Vulcan Materials acquires Butler Quarry in Pendleton County, Kentucky",
-     "date": "2026-09-30",
-     "points": 3.3,
-     "source": "https://www.aggbusiness.com/vulcan-materials-acquires-kentucky-quarry-from-greystone-client-hilltop-stone/",
-     "sales_angle": "Reach out to Vulcan's regional leadership to pitch contract mining, pit development, and overburden stripping support during their operational integration of the new site.",
-     "first_flagged": "2026-10-05T15:14:01+00:00"
     }
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
-   "latest_signal_at": "2026-12-05T19:49:16+00:00",
-   "is_new": false
+   "latest_signal_at": "2026-12-08T03:55:13+00:00",
+   "is_new": true
   },
   {
    "company": "CRH/Oldcastle",
