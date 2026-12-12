@@ -222,6 +222,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAEStAEBxCJF1-vLP6ikdPIGZ5qhshchSJc0qPqqB3riurC1AYgnH6sWehLakACEEybGOI383fSOwwHHccyu5yCLHxztmDJqxaDoUYRgKAEi5ckrY05Venhh8l7_l4gc05ZKObakY-V9T8TCBwf6piD99UPiOBQI4IBrpf1NaHEUGQEieBdHp_LyGchLes1NaBn-NFGOKv0hwD9F0vcbz24ECTI40Dfk6z8beI9woEt5WAa1WpyvyTU&sa=U&uoh=3&ved=2ahUKEwjK_4eX68SYAxXppCsGHfcWBEgQxfQBegQICRAC&usg=AOvVaw35VIVKQ8cjwRHxGAGSDb5Q",
      "publisher": "Daily Democrat"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESwQEBxCJF13US6iBrMMYeuCAj-MRdaYJ9iNAfWQlPkesApzU8rhqSkPHI86QTV1vFqFOmyKk3VIj8oYHyau6odg4cCXYbl8e5lwbpveXBKfAzqMFDFnLZH0D6Ob4kllcBGgVqfwT8s0Bpqngtxp70Z2OJLZgqz9ScwmN6b--5r7aIiCWZr5T7zAycQo_otnDrJjRTLW2FQ8qU7Oz5ucOqrrLArZvcpi4BTwaVpJBXNdJzCc-u1YMrxjFDNPn7mKRukAKx&sa=U&uoh=3&ved=2ahUKEwjboej8_cyYAxWTSDABHTU5KXwQxfQBegQIBxAC&usg=AOvVaw1UyK3pJGjmwMz3kgISa5Bf",
+     "publisher": "Winters Express"
     }
    ]
   },
@@ -354,6 +358,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESgwEBxCJF1_MP2NveVZ-8Hap3Sbqhy4MhKn7Q5jYX1oXWk20OeVbEWuSlilofICsj8xiVp7ExRX7oLRazul60Sz5FVh2NGIOBJ9TCKji1MiqkSa5WsRmogN0y1gJjgGaJW9vIa79kw9IBgA59gVxgAMPvEAphYDPJdAftjTFhm2Lilam7oQ&sa=U&uoh=3&ved=2ahUKEwiCqI-62reYAxWRGVkFHT-QFroQxfQBegQICxAC&usg=AOvVaw1eJ7sHak3WD0YsZLF7QewO",
      "publisher": "Construction & Demolition Recycling"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESmQEBxCJF141UlhUQY1dNF8vbjeg-SRfplPbk9wFqTuGMkJNmHLV8csR5GbaktbuaB3HH3qsoVB46ao3dOV2Pl7rjS8PzCs03e5PEVLuVixqorWLhAv7kvBp79qQHdKhBO81TnE-ZgiNeTbIow3_OoUTrwkgn3r2I1EyiW4VEL8jj8At-3tpP4FhXpCfB3Fdd07Ow1GKMqqzSwEg&sa=U&uoh=3&ved=2ahUKEwjjluaE_syYAxWzXUEAHXT_JLoQxfQBegQIChAC&usg=AOvVaw0IZ28RDmuiUAqLGDzm47wd",
+     "publisher": "Wisevoter"
     }
    ]
   },
@@ -385,6 +393,20 @@
   }
  ],
  "Titan America": [
+  {
+   "headline": "Titan America and Port Tampa Bay open new Berth 218",
+   "date": "2026-12-12",
+   "summary": "Titan America and Port Tampa Bay have commissioned Berth 218 to enhance bulk cement handling and regional distribution capabilities. The project represents a key logistics milestone following decades of partnership at the port.",
+   "sales_angle": "Connect with Titan America's regional logistics leadership to explore contract material handling, transloading, and bulk aggregate hauling support tied to expanded Florida port throughput.",
+   "signal_type": "capital_investment",
+   "strength": 2,
+   "verified": false,
+   "needs_source_check": false,
+   "source": "https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
+   "publisher": "megaproject.com",
+   "found_by": "news",
+   "first_seen": "2026-12-12T04:04:33+00:00"
+  },
   {
    "headline": "Keystone Cement acquisition closed",
    "date": "2026-05",
