@@ -4780,17 +4780,6 @@
   "name": "Moody Plant 2227",
   "state": "TX"
  },
- "new:4105364": {
-  "id": "new:4105364",
-  "first_seen": "2026-11-07T17:20:41+00:00",
-  "type": "new_site",
-  "status": "Intermittent",
-  "date": "2025-12-10",
-  "company": "CRH/Oldcastle",
-  "mine_id": "4105364",
-  "name": "1360 Rye 33",
-  "state": "TX"
- },
  "slowdown:4105364:2026Q3": {
   "id": "slowdown:4105364:2026Q3",
   "first_seen": "2026-11-07T17:20:41+00:00",
@@ -5572,6 +5561,182 @@
   "company": "Heidelberg Materials",
   "mine_id": "4501227",
   "name": "Cadman Black Diamond",
+  "state": "WA"
+ },
+ "status:202261:Active:2026-12-09": {
+  "id": "status:202261:Active:2026-12-09",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-09",
+  "company": "Vulcan Materials",
+  "mine_id": "202261",
+  "name": "WEST BROADWAY",
+  "state": "AZ"
+ },
+ "status:801101:Active:2026-12-07": {
+  "id": "status:801101:Active:2026-12-07",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-07",
+  "company": "Quikrete",
+  "mine_id": "801101",
+  "name": "Novada Cement FL",
+  "state": "FL"
+ },
+ "new:801101": {
+  "id": "new:801101",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "new_site",
+  "status": "Active",
+  "date": "2026-12-07",
+  "company": "Quikrete",
+  "mine_id": "801101",
+  "name": "Novada Cement FL",
+  "state": "FL"
+ },
+ "status:1500094:Abandoned:2026-10-30": {
+  "id": "status:1500094:Abandoned:2026-10-30",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-10-30",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1500094",
+  "name": "Somerset Stone Company",
+  "state": "KY"
+ },
+ "status:2302619:Active:2026-12-01": {
+  "id": "status:2302619:Active:2026-12-01",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2302619",
+  "name": "Bushwhacker Quarry",
+  "state": "MO"
+ },
+ "status:2302623:Active:2026-12-01": {
+  "id": "status:2302623:Active:2026-12-01",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2302623",
+  "name": "Blackwater Quarry",
+  "state": "MO"
+ },
+ "controller:2302623:2026-10-29": {
+  "id": "controller:2302623:2026-10-29",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "controller_change",
+  "controller": "CRH PLC",
+  "date": "2026-10-29",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2302623",
+  "name": "Blackwater Quarry",
+  "state": "MO"
+ },
+ "new:2302623": {
+  "id": "new:2302623",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "new_site",
+  "status": "Active",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2302623",
+  "name": "Blackwater Quarry",
+  "state": "MO"
+ },
+ "status:2700578:Temporarily Idled:2026-12-08": {
+  "id": "status:2700578:Temporarily Idled:2026-12-08",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-08",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2700578",
+  "name": "Portable 01.642",
+  "state": "NH"
+ },
+ "status:2902097:Active:2026-12-01": {
+  "id": "status:2902097:Active:2026-12-01",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2902097",
+  "name": "Bisti Wash Plant",
+  "state": "NM"
+ },
+ "new:2902097": {
+  "id": "new:2902097",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "new_site",
+  "status": "Active",
+  "date": "2026-12-01",
+  "company": "CRH/Oldcastle",
+  "mine_id": "2902097",
+  "name": "Bisti Wash Plant",
+  "state": "NM"
+ },
+ "status:3301408:Temporarily Idled:2026-12-07": {
+  "id": "status:3301408:Temporarily Idled:2026-12-07",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-07",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3301408",
+  "name": "Coshocton Plant",
+  "state": "OH"
+ },
+ "status:3503968:Abandoned:2026-12-03": {
+  "id": "status:3503968:Abandoned:2026-12-03",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-03",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3503968",
+  "name": "Grubbs Quarry",
+  "state": "OR"
+ },
+ "status:4300715:Temporarily Idled:2026-12-08": {
+  "id": "status:4300715:Temporarily Idled:2026-12-08",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-08",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4300715",
+  "name": "PIKE INDUSTRIES WASH SCREW-DANBY",
+  "state": "VT"
+ },
+ "status:4503537:Abandoned:2026-12-03": {
+  "id": "status:4503537:Abandoned:2026-12-03",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-03",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4503537",
+  "name": "Hospital Quarry",
+  "state": "WA"
+ },
+ "status:4503538:Abandoned:2026-12-03": {
+  "id": "status:4503538:Abandoned:2026-12-03",
+  "first_seen": "2026-12-13T03:50:33+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-03",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4503538",
+  "name": "Kiona Quarry",
   "state": "WA"
  }
 }
