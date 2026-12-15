@@ -1,6 +1,20 @@
 {
  "CRH/Oldcastle": [
   {
+   "headline": "Ash Grove to sell Oregon pozzolan asset to Progressive Planet for $4.3M",
+   "date": "2026-12-07",
+   "summary": "CRH subsidiary Ash Grove Cement has agreed to sell DE-Source Inc., which holds mining rights to pozzolanic reserves at an Oregon extraction site, to Progressive Planet for $4.3 million. Ash Grove will retain a three-year right of first refusal to purchase material from the site for cement and concrete production.",
+   "sales_angle": "Reach out to buyer Progressive Planet and Ash Grove to offer contract mining, quarry development, and material handling services at the newly acquired Oregon deposit.",
+   "signal_type": "divestiture",
+   "strength": 3,
+   "verified": true,
+   "needs_source_check": false,
+   "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq_qKGhdpgCihFPb4u7bjGkuBv9K_En-I-LmF3_8_zLK-z1kA0-5A8cYRkYuogO1ycvXHNDJVykLjd12ESs7Mc6SFivEazD7EgX14IhvdUHhEOOXeKZ3KrH-3RWHWhJWBxPQHgqZQ6YmiZqVurJqpFPkDgrin7V8LEl8MxidrEWx8Psoaps4sUfPpGdMpplocbqdc5NYwddAh-JZqj2bM=",
+   "publisher": "International Cement Review",
+   "found_by": "research",
+   "first_seen": "2026-12-15T07:21:22+00:00"
+  },
+  {
    "headline": "CRH Americas Materials acquires Western Rock Resources and Columbia Northwest Recycling",
    "date": "2026-11-09",
    "summary": "CRH Americas Materials expanded its Pacific Northwest presence by acquiring Oregon-based Western Rock Resources and Columbia Northwest Recycling, adding four quarries and recycling assets.",
@@ -230,6 +244,14 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESwQEBxCJF10RRIZNiV6PZIpZEMp10W7XALt-143AtT88isvCWqR4Pj5cDcUmJxH_IobTY0we6KIr9bFyMBEEBwm3hoET55-y9hdo9J0NZnXzv_xh8E2on8b0btR2V-r11SvSJyABSUIDIolbF5PTJ54x9cB9C3pURzBs87TBC6in54tweAHTnXZqt7gKUZwU_jA2n2mnzt2dW0a5B_cf56DwD5CuhZH9nhYawNGW5PimqZ6YotGxou2fiZ2uFL0xkSSCn&sa=U&uoh=3&ved=2ahUKEwi2z6nlqc2YAxU9M1kFHXomItQQxfQBegQIBxAC&usg=AOvVaw2HAW9cIjPZUGnxFJXNAbqe",
      "publisher": "Winters Express"
+    },
+    {
+     "url": "https://www.abridged.org/news/gravel-mine-cache-creek-esparto/",
+     "publisher": "Abridged – PBS KVIE"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqg2vxv1zIdkJV2L2WAdXqSaXmIhdMAGcwub0VFOJh4Inns-vyzCHzlYc3KLocKSEUFC6DT915hQ1JXGy_5ErKrtLfe2Opi6_ocOrOleYZRx8ObgfycUlYaW2iqmqULpAnB2TVohbObtznjBNC2IyofA==",
+     "publisher": "Davis Vanguard"
     }
    ]
   },
@@ -327,7 +349,13 @@
    "source": "https://www.lancasterny.gov/document-center/town-board-minutes-agendas/2026-town-board-meeting-agenda-minutes/7390-12-7-2026-tba/file.html",
    "publisher": "Town of Lancaster",
    "found_by": "research",
-   "first_seen": "2026-12-07T23:36:44+00:00"
+   "first_seen": "2026-12-07T23:36:44+00:00",
+   "also_reported_by": [
+    {
+     "url": "https://www.lancasterny.gov/document-center/town-board-minutes-agendas/2026-town-board-meeting-agenda-minutes/7392-12-7-2026-tbm/file.html",
+     "publisher": "Town of Lancaster"
+    }
+   ]
   },
   {
    "headline": "Amrize invests $10.2M to expand Memphis cement distribution terminal",
@@ -370,6 +398,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESmQEBxCJF1y_kYMAznstmz9IJif4YRBGUh3pqt-Wdy-c-URo4HiCNy-CkaGD6ICKUUqbBPdNxIp5heatBwIyDrn_nVBJ1ZNH6XF0KjVAGnFNWyUkAiVPypvsQm769jlbhROFtub8xuozPT6mokHGPFGv0oN2i1tRj2r7RrhmfQgZoVIXgUW-X7ac1AbStk2HT4o4j5ITu6JnUJ4Q&sa=U&uoh=3&ved=2ahUKEwiArKfqqc2YAxXFmokEHZSlOF8QxfQBegQIBRAC&usg=AOvVaw0EqHDQritKJqQF9zQoiIYZ",
      "publisher": "Wisevoter"
+    },
+    {
+     "url": "https://www.worldconstructiontoday.com/news/amrize-announces-16-million-memphis-cement-terminal-expansion/",
+     "publisher": "poppress"
     }
    ]
   },
@@ -380,6 +412,20 @@
   }
  ],
  "Rogers Group": [
+  {
+   "headline": "Rogers Group applies for air permit for new crushing and sizing facility in Hartsville, Tennessee",
+   "date": "2026-12-10",
+   "summary": "Rogers Group has submitted an air pollution control construction permit application to TDEC for a nonmetallic mineral crushing and sizing operation at 4371 Carter Branch Road in Hartsville, Tennessee.",
+   "sales_angle": "Contact Rogers Group's Tennessee leadership to offer contract crushing, pit development, and overburden removal services for this planned Hartsville facility.",
+   "signal_type": "permit",
+   "strength": 4,
+   "verified": true,
+   "needs_source_check": false,
+   "source": "https://www.tn.gov/environment/ppo/air.html",
+   "publisher": "Tennessee Department of Environment and Conservation",
+   "found_by": "research",
+   "first_seen": "2026-12-15T07:21:22+00:00"
+  },
   {
    "headline": "Rogers Group pursues rezoning and annexation for 542-acre mine in North Carolina",
    "date": "2026-10-06",
@@ -402,6 +448,20 @@
  ],
  "Titan America": [
   {
+   "headline": "Titan America invests $30M in Pennsylvania fly ash beneficiation facility",
+   "date": "2026-12-08",
+   "summary": "Titan America's subsidiary Separation Technologies is investing approximately $30 million to construct a fly ash beneficiation plant in Pennsylvania to process 600,000 tons of landfilled material annually starting in Q3 2027.",
+   "sales_angle": "Approach Titan America's project team to offer contract excavation, landfill ash reclamation, and material handling services ahead of the 2027 launch.",
+   "signal_type": "capital_investment",
+   "strength": 1,
+   "verified": true,
+   "needs_source_check": true,
+   "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M12-9HKNOj7eNuKy8GW3ksT4rzizagxDhUocgilgc9DkHD6qsoVWAY7XQu79zMHQVQE4MjGF_mpER-Xvb_D4GwLrAaq5Mo2h9ELXXaQoz_zmObLElB-SuyywJaRuN5Ecm3DaGzgexUVjR6s4nnwmanFoHdRQNwO7-Msykm2W4tpF6prho5oFjOeWAhRI11PlhQyA3N5ocmZXjHr16C5_VTk8G9sweTg_A1rI2lzWzD_Axl98u7dQANh5",
+   "publisher": "Seeking Alpha",
+   "found_by": "research",
+   "first_seen": "2026-12-15T07:21:22+00:00"
+  },
+  {
    "headline": "Titan America and Port Tampa Bay open new Berth 218",
    "date": "2026-12-12",
    "summary": "Titan America and Port Tampa Bay have commissioned Berth 218 to enhance bulk cement handling and regional distribution capabilities. The project represents a key logistics milestone following decades of partnership at the port.",
@@ -413,7 +473,13 @@
    "source": "https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
    "publisher": "megaproject.com",
    "found_by": "news",
-   "first_seen": "2026-12-12T04:04:33+00:00"
+   "first_seen": "2026-12-12T04:04:33+00:00",
+   "also_reported_by": [
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv53JUlV7KBbnS9R-pPKWQxeQyFuoji8rdqrzLhHlSLzalyXQADfOl4xkAiocwV9lJZVT9YqB5H39MTSteZWx-KkTVn06rvZLI65qu4X7xwVl0FsIA3RTTmlNx0TFt96L89cjTf0fPGztVKYmVMIhV8_Z_LmKO3lY-mvNr086IZN0TSG2H1QS2JLIZrPiFBjhuUKLSORI6Xccf",
+     "publisher": "CW Group"
+    }
+   ]
   },
   {
    "headline": "Keystone Cement acquisition closed",
@@ -791,6 +857,10 @@
     {
      "url": "https://pulse2.com/knife-river-acquires-calportland-construction-to-expand-on-californias-central-coast/",
      "publisher": "Pulse 2.0"
+    },
+    {
+     "url": "https://investors.kniferiver.com/news/news-details/2026/Knife-River-Acquires-CalPortland-Construction-in-California/default.aspx",
+     "publisher": "Business Wire"
     }
    ]
   },
