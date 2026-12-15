@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:22:25+00:00",
+ "generated_at": "2026-12-15T08:31:21+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
@@ -258,7 +258,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-15T07:22:25+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Vulcan Materials",
@@ -708,7 +708,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-15T07:22:25+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Heidelberg Materials",
@@ -1445,7 +1445,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-15T07:22:25+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "CalPortland",
@@ -1580,7 +1580,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-15T07:22:25+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Cemex",
