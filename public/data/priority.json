@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:04:44+00:00",
+ "generated_at": "2026-12-16T07:16:45+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
@@ -262,7 +262,7 @@
   },
   {
    "company": "Vulcan Materials",
-   "score": 126.7,
+   "score": 140.3,
    "flagged_site_count": 19,
    "sites": [
     {
@@ -438,6 +438,16 @@
    ],
    "company_news": [
     {
+     "id": "cnews:https://www.google.com/url?opi=89978449&q=CAESpwEBxCJF1wVweBUSEzgta66-FpYWvDxQ7mHcGfy1K6L9u20iUW9zEIZBSzMXylRo5H6MXNLZN8ljvlMpB2pPK2r9ruQZaoiwq6Piyqr4X3kQCCno1yES4AwRFMroIt0c5YJ3fL71RrOzF5ZjNOF_pHBLLOkR1vrjMDCjTYwkNuygcbKnauwnb4qbpb-dneYGJdQQxHcmY5zrOWGyPOd6yxQRLap1xzHNeQ&sa=U&uoh=3&ved=2ahUKEwjan6uZsNeYAxXrLFkFHdMHLzgQxfQBegQIChAC&usg=AOvVaw3fjusz4SKlBm6fMrbgkv-u",
+     "type": "company_news",
+     "text": "Vulcan Materials Announces Retirement of Chairman Tom Hill; CEO Ronnie Pruitt Named Successor",
+     "date": "2026-12-11",
+     "points": 13.6,
+     "source": "https://www.google.com/url?opi=89978449&q=CAESpwEBxCJF1wVweBUSEzgta66-FpYWvDxQ7mHcGfy1K6L9u20iUW9zEIZBSzMXylRo5H6MXNLZN8ljvlMpB2pPK2r9ruQZaoiwq6Piyqr4X3kQCCno1yES4AwRFMroIt0c5YJ3fL71RrOzF5ZjNOF_pHBLLOkR1vrjMDCjTYwkNuygcbKnauwnb4qbpb-dneYGJdQQxHcmY5zrOWGyPOd6yxQRLap1xzHNeQ&sa=U&uoh=3&ved=2ahUKEwjan6uZsNeYAxXrLFkFHdMHLzgQxfQBegQIChAC&usg=AOvVaw3fjusz4SKlBm6fMrbgkv-u",
+     "sales_angle": "Reach out to Vulcan executive leadership to reaffirm vendor relationships and introduce contract mining support during the board-level leadership transition.",
+     "first_flagged": "2026-12-16T07:16:45+00:00"
+    },
+    {
      "id": "cnews:https://www.dailytrib.com/2026/12/07/burnet-group-challenges-state-agency-on-quarrys-air-quality-permit/",
      "type": "company_news",
      "text": "Citizen group challenges air permit for Vulcan's planned Burnet County quarry",
@@ -476,21 +486,11 @@
      "source": "https://www.prnewswire.com/news-releases/vulcan-reports-third-quarter-2026-results-302922797.html",
      "sales_angle": "Reach out to Vulcan's regional operating leadership in Tennessee and Ohio to offer contract drilling, overburden removal, and load-and-haul support across the newly integrated aggregate sites.",
      "first_flagged": "2026-11-02T20:02:55+00:00"
-    },
-    {
-     "id": "cnews:https://www.gurufocus.com/news/9138308/vulcan-materials-vmc-announces-retirement-of-senior-vp-david-p-clement",
-     "type": "company_news",
-     "text": "Vulcan Materials Operations Support and Procurement SVP David Clement to Retire",
-     "date": "2026-10-23",
-     "points": 2.7,
-     "source": "https://www.gurufocus.com/news/9138308/vulcan-materials-vmc-announces-retirement-of-senior-vp-david-p-clement",
-     "sales_angle": "Reach out to Vulcan's operations leadership to maintain contact and introduce outsourced mining services as procurement and operational support leadership transitions.",
-     "first_flagged": "2026-10-23T15:44:20+00:00"
     }
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
-   "latest_signal_at": "2026-12-08T03:55:13+00:00",
-   "is_new": false
+   "latest_signal_at": "2026-12-16T07:16:45+00:00",
+   "is_new": true
   },
   {
    "company": "Rogers Group",
@@ -1046,7 +1046,7 @@
    ],
    "first_flagged": "2026-10-05T15:14:01+00:00",
    "latest_signal_at": "2026-12-16T05:04:44+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Quikrete",
