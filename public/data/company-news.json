@@ -264,6 +264,14 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESwQEBxCJF1yOpUVZMCBBfqDzoTC87GFuijJiskNC7rBlC33xGAS51X__xJqCq7zGVZImhkXO5b7KlYVb2WOBXFrxJfAKicu8CG-8FXzajeMpN8FMdnA6TB5GXwGiE6qcSeYnFFRSUeh1BcXMXctL6eI55tJ_cQZ5L-7HEZ8Xr0-IPyUZUfVcwsSbM6QT5XZ6-Dvu7aeMwaho6m3JMquPRCYlebrsoZXoU5qs3xsUfDFQQMwf1IUjc-GvY21CugyurJ9nR&sa=U&uoh=3&ved=2ahUKEwjek-r6qtWYAxWOBUQIHVvlAFIQxfQBegQIBhAC&usg=AOvVaw3La8trhyNXQ6ULfqeee7um",
      "publisher": "Winters Express"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESegHEIkXXr1zdXAMlEzeCXoO1vYWnoMSkDvzJPuQzZATr84tGjyUigwhpJxeOVy3HC0EyF6Q_1Ow5c-yKPy4wpwuYMsL0S5-QpwZVUnJT5BP-XpEkQTa_DPKW3lB462WsgW-40L6IQb4mN0xcPTLPXusL0jAd8X0I1X8o&sa=U&uoh=3&ved=2ahUKEwib0eiIkteYAxVFJEQIHVRQJVIQxfQBegQIDRAC&usg=AOvVaw1HFgnhBlVDYSiX2X52W8In",
+     "publisher": "Abridged – PBS KVIE"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESwQEBxCJF12-i3GI0MsPO5Xcnhldz4y5daxtS3CDYcFjWPNm21culGOdIJnQfVV-SvZIkm1M9WDxDxDMDu1TRraLzXnvEaqK4W3pn6gFQ2wNBQYPg2ikqHROGyOSG5Q7S8OtesaTh7r0b-Y0gSvtHlsyHHJP48ZnN2XUw2iOSQytKsVvJDrQ04iTLS_QuTXNma9GdCAzKWxh8mitbe48NOY_RDDBGtYpXSKQt8PU8gStluG7SyYRDn6xgEXQABy4DIluj&sa=U&uoh=3&ved=2ahUKEwib0eiIkteYAxVFJEQIHVRQJVIQxfQBegQIBxAC&usg=AOvVaw2ReBngBPwwRjs7vFm_WP5q",
+     "publisher": "Winters Express"
     }
    ]
   },
@@ -899,6 +907,26 @@
   }
  ],
  "Cemex": [
+  {
+   "headline": "Cemex adds 237 ready-mix trucks across Texas and Florida",
+   "date": "2026-12-16",
+   "summary": "Cemex is deploying 237 new ready-mix concrete trucks across major metropolitan markets in Houston, San Antonio, and Florida.",
+   "sales_angle": "Connect with Cemex regional operational leadership to pitch contract aggregate hauling and pit production services needed to feed expanded downstream ready-mix fleets.",
+   "signal_type": "capital_investment",
+   "strength": 2,
+   "verified": false,
+   "needs_source_check": false,
+   "source": "https://www.gurufocus.com/news/9257930/cemex-cx-adds-237-readymix-trucks-in-houston-san-antonio-and-florida",
+   "publisher": "GuruFocus",
+   "found_by": "news",
+   "first_seen": "2026-12-16T05:00:57+00:00",
+   "also_reported_by": [
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAEStAEBxCJF14hH2mQpjG9dWiAkyGn5IXbRfmC0HsBACevMPQ6zPCrgm7SgNqszM9JZqvpkOxlaKBjaSsbCB2NZnsU63C_YEAATvf0CT9HCMgHw63Pc-w2V-mu9UvePR8BvGm5obJmLX3ez425jPovuVh-x4P_uzrd2rBpnyhylr7MokNOaLfeR2qX1Y7MVgRHfSj8fZByGHyYCrDvuNbqlrLx5f9eKAm0mGs2yi2v3mATOiJGY390&sa=U&uoh=3&ved=2ahUKEwja-a6OkteYAxX6kmoFHf1RCVQQxfQBegQIBhAC&usg=AOvVaw1HVWawJ7y2XiElkuicK2GV",
+     "publisher": "StockTitan"
+    }
+   ]
+  },
   {
    "headline": "Maschmeyer Concrete acquires Georgia operations from Cemex unit Ready Mix USA",
    "date": "2026-11-02",
