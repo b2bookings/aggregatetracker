@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T16:43:46+00:00",
+ "generated_at": "2026-12-18T19:24:07+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
-   "score": 162.1,
+   "score": 162.0,
    "flagged_site_count": 29,
    "sites": [
     {
@@ -134,14 +134,14 @@
      "company": "CRH/Oldcastle",
      "state": "KS",
      "county": "Johnson",
-     "score": 31.8,
+     "score": 31.7,
      "reasons": [
       {
        "id": "ramp:1400068:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +58% year over year (33 employees)",
        "date": "2026-09-30",
-       "points": 16.2,
+       "points": 16.1,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -192,14 +192,14 @@
      "company": "CRH/Oldcastle",
      "state": "CT",
      "county": "New London",
-     "score": 31.7,
+     "score": 31.5,
      "reasons": [
       {
        "id": "ramp:600393:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +171% year over year (15 employees)",
        "date": "2026-09-30",
-       "points": 18.9,
+       "points": 18.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -272,7 +272,7 @@
   },
   {
    "company": "Vulcan Materials",
-   "score": 134.7,
+   "score": 134.3,
    "flagged_site_count": 16,
    "sites": [
     {
@@ -281,7 +281,7 @@
      "company": "Vulcan Materials",
      "state": "CA",
      "county": "Santa Clara",
-     "score": 51.5,
+     "score": 51.3,
      "reasons": [
       {
        "id": "status:405987:Active:2026-11-30",
@@ -296,7 +296,7 @@
        "type": "ramp_up",
        "text": "Hours up +92% year over year (16 employees)",
        "date": "2026-09-30",
-       "points": 18.4,
+       "points": 18.2,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -320,14 +320,14 @@
      "company": "Vulcan Materials",
      "state": "TN",
      "county": "Marion",
-     "score": 33.8,
+     "score": 33.6,
      "reasons": [
       {
        "id": "ramp:4003605:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +33% year over year (11 employees)",
        "date": "2026-09-30",
-       "points": 14.7,
+       "points": 14.5,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -359,14 +359,14 @@
      "company": "Vulcan Materials",
      "state": "TX",
      "county": "Uvalde",
-     "score": 31.7,
+     "score": 31.5,
      "reasons": [
       {
        "id": "ramp:4105703:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +385% year over year (32 employees)",
        "date": "2026-09-30",
-       "points": 18.9,
+       "points": 18.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -389,14 +389,14 @@
      "company": "Vulcan Materials",
      "state": "AL",
      "county": "Jackson",
-     "score": 27.0,
+     "score": 26.9,
      "reasons": [
       {
        "id": "ramp:100130:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +67% year over year (13 employees)",
        "date": "2026-09-30",
-       "points": 16.8,
+       "points": 16.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -420,14 +420,14 @@
      "company": "Vulcan Materials",
      "state": "TN",
      "county": "Rhea",
-     "score": 26.4,
+     "score": 26.2,
      "reasons": [
       {
        "id": "ramp:4002961:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +52% year over year (10 employees)",
        "date": "2026-09-30",
-       "points": 15.9,
+       "points": 15.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -504,7 +504,7 @@
   },
   {
    "company": "Rogers Group",
-   "score": 120.8,
+   "score": 120.2,
    "flagged_site_count": 9,
    "sites": [
     {
@@ -513,14 +513,14 @@
      "company": "Rogers Group",
      "state": "TN",
      "county": "Loudon",
-     "score": 43.0,
+     "score": 42.6,
      "reasons": [
       {
        "id": "ramp:4003609:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +92% year over year (15 employees)",
        "date": "2026-09-30",
-       "points": 18.4,
+       "points": 18.2,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -528,7 +528,7 @@
        "type": "ramp_up",
        "text": "Hours up +149% year over year (16 employees)",
        "date": "2026-06-30",
-       "points": 13.7,
+       "points": 13.5,
        "first_flagged": "2026-10-10T16:52:32+00:00"
       },
       {
@@ -581,14 +581,14 @@
      "company": "Rogers Group",
      "state": "AL",
      "county": "Morgan",
-     "score": 34.9,
+     "score": 34.7,
      "reasons": [
       {
        "id": "ramp:103356:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +54% year over year (27 employees)",
        "date": "2026-09-30",
-       "points": 16.0,
+       "points": 15.8,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -621,14 +621,14 @@
      "company": "Rogers Group",
      "state": "AL",
      "county": "Franklin",
-     "score": 30.4,
+     "score": 30.2,
      "reasons": [
       {
        "id": "ramp:103596:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +79% year over year (17 employees)",
        "date": "2026-09-30",
-       "points": 17.6,
+       "points": 17.4,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -651,14 +651,14 @@
      "company": "Rogers Group",
      "state": "VA",
      "county": "Shenandoah",
-     "score": 29.8,
+     "score": 29.6,
      "reasons": [
       {
        "id": "ramp:4400081:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +51% year over year (13 employees)",
        "date": "2026-09-30",
-       "points": 15.8,
+       "points": 15.6,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -722,8 +722,8 @@
   },
   {
    "company": "Amrize",
-   "score": 83.0,
-   "flagged_site_count": 6,
+   "score": 82.8,
+   "flagged_site_count": 5,
    "sites": [
     {
      "mine_id": "2100080",
@@ -781,14 +781,14 @@
      "company": "Amrize",
      "state": "FL",
      "county": "Citrus",
-     "score": 31.4,
+     "score": 31.2,
      "reasons": [
       {
        "id": "ramp:801110:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +97% year over year (18 employees)",
        "date": "2026-09-30",
-       "points": 18.7,
+       "points": 18.5,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -891,14 +891,14 @@
      "company": "Amrize",
      "state": "TX",
      "county": "Ector",
-     "score": 15.2,
+     "score": 15.0,
      "reasons": [
       {
        "id": "ramp:4104624:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +41% year over year (24 employees)",
        "date": "2026-09-30",
-       "points": 15.2,
+       "points": 15.0,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       }
      ],
@@ -943,7 +943,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-18T16:43:46+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Cemex",
@@ -1111,7 +1111,7 @@
   },
   {
    "company": "Heidelberg Materials",
-   "score": 75.7,
+   "score": 75.3,
    "flagged_site_count": 11,
    "sites": [
     {
@@ -1120,14 +1120,14 @@
      "company": "Heidelberg Materials",
      "state": "NY",
      "county": "Onondaga",
-     "score": 43.9,
+     "score": 43.7,
      "reasons": [
       {
        "id": "ramp:3000060:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +149% year over year (96 employees)",
        "date": "2026-09-30",
-       "points": 18.9,
+       "points": 18.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1159,14 +1159,14 @@
      "company": "Heidelberg Materials",
      "state": "WA",
      "county": "Clark",
-     "score": 28.3,
+     "score": 28.2,
      "reasons": [
       {
        "id": "ramp:4503293:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +34% year over year (13 employees)",
        "date": "2026-09-30",
-       "points": 14.7,
+       "points": 14.6,
        "first_flagged": "2026-11-30T23:14:47+00:00"
       },
       {
@@ -1206,14 +1206,14 @@
      "company": "Heidelberg Materials",
      "state": "NY",
      "county": "Onondaga",
-     "score": 26.8,
+     "score": 26.7,
      "reasons": [
       {
        "id": "ramp:3000052:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +71% year over year (21 employees)",
        "date": "2026-09-30",
-       "points": 17.0,
+       "points": 16.9,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1235,14 +1235,14 @@
      "company": "Heidelberg Materials",
      "state": "IL",
      "county": "Will",
-     "score": 25.5,
+     "score": 25.3,
      "reasons": [
       {
        "id": "ramp:1100070:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +46% year over year (33 employees)",
        "date": "2026-09-30",
-       "points": 15.5,
+       "points": 15.3,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1264,14 +1264,14 @@
      "company": "Heidelberg Materials",
      "state": "GA",
      "county": "De Kalb",
-     "score": 25.4,
+     "score": 25.2,
      "reasons": [
       {
        "id": "ramp:900063:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +42% year over year (25 employees)",
        "date": "2026-09-30",
-       "points": 15.3,
+       "points": 15.1,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1295,8 +1295,8 @@
   },
   {
    "company": "Quikrete",
-   "score": 65.8,
-   "flagged_site_count": 2,
+   "score": 61.3,
+   "flagged_site_count": 1,
    "sites": [
     {
      "mine_id": "801101",
@@ -1321,25 +1321,6 @@
        "date": "2026-12-07",
        "points": 22.0,
        "first_flagged": "2026-12-13T03:50:34+00:00"
-      }
-     ],
-     "contacts": []
-    },
-    {
-     "mine_id": "3800757",
-     "name": "Andrews Quarry",
-     "company": "Quikrete",
-     "state": "SC",
-     "county": "Williamsburg",
-     "score": 15.0,
-     "reasons": [
-      {
-       "id": "ramp:3800757:2026Q3",
-       "type": "ramp_up",
-       "text": "Hours up +38% year over year (10 employees)",
-       "date": "2026-09-30",
-       "points": 15.0,
-       "first_flagged": "2026-11-07T17:20:41+00:00"
       }
      ],
      "contacts": []
@@ -1403,8 +1384,8 @@
   },
   {
    "company": "Summit Materials",
-   "score": 58.8,
-   "flagged_site_count": 5,
+   "score": 53.9,
+   "flagged_site_count": 4,
    "sites": [
     {
      "mine_id": "4200941",
@@ -1412,14 +1393,14 @@
      "company": "Summit Materials",
      "state": "UT",
      "county": "Utah",
-     "score": 31.3,
+     "score": 31.1,
      "reasons": [
       {
        "id": "ramp:4200941:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +124% year over year (12 employees)",
        "date": "2026-09-30",
-       "points": 18.9,
+       "points": 18.7,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1441,14 +1422,14 @@
      "company": "Summit Materials",
      "state": "TX",
      "county": "Liberty",
-     "score": 25.6,
+     "score": 25.4,
      "reasons": [
       {
        "id": "ramp:4104631:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +51% year over year (18 employees)",
        "date": "2026-09-30",
-       "points": 15.8,
+       "points": 15.6,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1466,49 +1447,19 @@
      ]
     },
     {
-     "mine_id": "3402026",
-     "name": "Atoka Quarry",
-     "company": "Summit Materials",
-     "state": "OK",
-     "county": "Atoka",
-     "score": 25.5,
-     "reasons": [
-      {
-       "id": "ramp:3402026:2026Q3",
-       "type": "ramp_up",
-       "text": "Hours up +52% year over year (10 employees)",
-       "date": "2026-09-30",
-       "points": 15.9,
-       "first_flagged": "2026-11-07T17:20:41+00:00"
-      },
-      {
-       "id": "ramp:3402026:2026Q2",
-       "type": "ramp_up",
-       "text": "Hours up +26% year over year (10 employees)",
-       "date": "2026-06-30",
-       "points": 9.6,
-       "first_flagged": "2026-11-07T17:20:41+00:00"
-      }
-     ],
-     "contacts": [
-      "charlie.sedlock@summit-materials.com",
-      "salexander@acgmaterials.com"
-     ]
-    },
-    {
      "mine_id": "3401950",
      "name": "Sawyer Quarry",
      "company": "Summit Materials",
      "state": "OK",
      "county": "Choctaw",
-     "score": 25.4,
+     "score": 25.3,
      "reasons": [
       {
        "id": "ramp:3401950:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +32% year over year (47 employees)",
        "date": "2026-09-30",
-       "points": 14.6,
+       "points": 14.5,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1526,19 +1477,27 @@
      ]
     },
     {
-     "mine_id": "3401930",
-     "name": "Pope's Point",
+     "mine_id": "3402026",
+     "name": "Atoka Quarry",
      "company": "Summit Materials",
      "state": "OK",
-     "county": "Bryan",
-     "score": 15.0,
+     "county": "Atoka",
+     "score": 25.3,
      "reasons": [
       {
-       "id": "ramp:3401930:2026Q3",
+       "id": "ramp:3402026:2026Q3",
        "type": "ramp_up",
-       "text": "Hours up +39% year over year (23 employees)",
+       "text": "Hours up +52% year over year (10 employees)",
        "date": "2026-09-30",
-       "points": 15.0,
+       "points": 15.7,
+       "first_flagged": "2026-11-07T17:20:41+00:00"
+      },
+      {
+       "id": "ramp:3402026:2026Q2",
+       "type": "ramp_up",
+       "text": "Hours up +26% year over year (10 employees)",
+       "date": "2026-06-30",
+       "points": 9.6,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       }
      ],
@@ -1555,7 +1514,7 @@
   },
   {
    "company": "Titan America",
-   "score": 49.5,
+   "score": 49.3,
    "flagged_site_count": 1,
    "sites": [
     {
@@ -1564,14 +1523,14 @@
      "company": "Titan America",
      "state": "VA",
      "county": "Augusta",
-     "score": 30.6,
+     "score": 30.4,
      "reasons": [
       {
        "id": "ramp:4402385:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +83% year over year (10 employees)",
        "date": "2026-09-30",
-       "points": 17.8,
+       "points": 17.6,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1753,7 +1712,7 @@
   },
   {
    "company": "Carmeuse",
-   "score": 23.9,
+   "score": 23.7,
    "flagged_site_count": 1,
    "sites": [
     {
@@ -1762,14 +1721,14 @@
      "company": "Carmeuse",
      "state": "VA",
      "county": "Frederick",
-     "score": 23.9,
+     "score": 23.7,
      "reasons": [
       {
        "id": "ramp:4400049:2026Q3",
        "type": "ramp_up",
        "text": "Hours up +27% year over year (27 employees)",
        "date": "2026-09-30",
-       "points": 14.3,
+       "points": 14.1,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -1932,14 +1891,14 @@
    "linkedin": "http://www.linkedin.com/in/bart-mayer-16ba256",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 25.8,
+   "score": 25.6,
    "reasons": [
     {
      "id": "site:mayerb@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 25.8,
+     "points": 25.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1957,14 +1916,14 @@
    "linkedin": "http://www.linkedin.com/in/greg-wilkerson-22421138",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 25.8,
+   "score": 25.6,
    "reasons": [
     {
      "id": "site:wilkersong@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 25.8,
+     "points": 25.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1982,14 +1941,14 @@
    "linkedin": "http://www.linkedin.com/in/peter-finie-062a0135",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 25.8,
+   "score": 25.6,
    "reasons": [
     {
      "id": "site:finiep@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 25.8,
+     "points": 25.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2082,14 +2041,14 @@
    "linkedin": "http://www.linkedin.com/in/derek-roberts-53323b16",
    "sf_id": null,
    "linked_site": "4003609",
-   "score": 21.5,
+   "score": 21.3,
    "reasons": [
     {
      "id": "site:derek.roberts@rogersgroupinc.com:4003609",
      "type": "site_signal",
      "text": "Best-placed contact for Blount-Loudon Quarry (TN) - Hours up +92% year over year (15 employees)",
      "date": "2026-09-30",
-     "points": 21.5,
+     "points": 21.3,
      "first_flagged": "2026-10-10T16:52:32+00:00"
     }
    ],
@@ -2107,14 +2066,14 @@
    "linkedin": "http://www.linkedin.com/in/john-ross-harvell-aa7894166",
    "sf_id": null,
    "linked_site": "4003609",
-   "score": 21.5,
+   "score": 21.3,
    "reasons": [
     {
      "id": "site:jharvell@rogersgroupinc.com:4003609",
      "type": "site_signal",
      "text": "Best-placed contact for Blount-Loudon Quarry (TN) - Hours up +92% year over year (15 employees)",
      "date": "2026-09-30",
-     "points": 21.5,
+     "points": 21.3,
      "first_flagged": "2026-10-10T16:52:32+00:00"
     }
    ],
@@ -2207,14 +2166,14 @@
    "linkedin": "http://www.linkedin.com/in/allen-ramer-89359016",
    "sf_id": null,
    "linked_site": "4003605",
-   "score": 16.9,
+   "score": 16.8,
    "reasons": [
     {
      "id": "site:ramera@vmcmail.com:4003605",
      "type": "site_signal",
      "text": "Best-placed contact for Nickajack Quarry (TN) - Hours up +33% year over year (11 employees)",
      "date": "2026-09-30",
-     "points": 16.9,
+     "points": 16.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2232,14 +2191,14 @@
    "linkedin": "http://www.linkedin.com/in/jack-lambert-94a413a1",
    "sf_id": null,
    "linked_site": "4003605",
-   "score": 16.9,
+   "score": 16.8,
    "reasons": [
     {
      "id": "site:jack.lambert@vulcanmaterials.com:4003605",
      "type": "site_signal",
      "text": "Best-placed contact for Nickajack Quarry (TN) - Hours up +33% year over year (11 employees)",
      "date": "2026-09-30",
-     "points": 16.9,
+     "points": 16.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2257,14 +2216,14 @@
    "linkedin": "http://www.linkedin.com/in/jon-badgett-45189b89",
    "sf_id": null,
    "linked_site": "4003605",
-   "score": 16.9,
+   "score": 16.8,
    "reasons": [
     {
      "id": "site:badgettj@vmcmail.com:4003605",
      "type": "site_signal",
      "text": "Best-placed contact for Nickajack Quarry (TN) - Hours up +33% year over year (11 employees)",
      "date": "2026-09-30",
-     "points": 16.9,
+     "points": 16.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2332,14 +2291,14 @@
    "linkedin": "http://www.linkedin.com/in/charlie-sedlock-98930a25",
    "sf_id": null,
    "linked_site": "4200941",
-   "score": 15.7,
+   "score": 15.6,
    "reasons": [
     {
      "id": "site:charlie.sedlock@summit-materials.com:4200941",
      "type": "site_signal",
      "text": "Best-placed contact for HIGHLAND PIT (UT) - Hours up +124% year over year (12 employees)",
      "date": "2026-09-30",
-     "points": 15.7,
+     "points": 15.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2357,14 +2316,14 @@
    "linkedin": "http://www.linkedin.com/in/thomasapostolos",
    "sf_id": null,
    "linked_site": "801110",
-   "score": 15.7,
+   "score": 15.6,
    "reasons": [
     {
      "id": "site:thomas.apostolos@amrize.com:801110",
      "type": "site_signal",
      "text": "Best-placed contact for Amrize Crystal River Quarry (FL) - Hours up +97% year over year (18 employees)",
      "date": "2026-09-30",
-     "points": 15.7,
+     "points": 15.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2382,14 +2341,14 @@
    "linkedin": "http://www.linkedin.com/in/kevin-black-2945a7383",
    "sf_id": null,
    "linked_site": "4402385",
-   "score": 15.3,
+   "score": 15.2,
    "reasons": [
     {
      "id": "site:kblack@titanamerica.com:4402385",
      "type": "site_signal",
      "text": "Best-placed contact for D M Conner Sand Co (VA) - Hours up +83% year over year (10 employees)",
      "date": "2026-09-30",
-     "points": 15.3,
+     "points": 15.2,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2407,14 +2366,14 @@
    "linkedin": "http://www.linkedin.com/in/patrick-mccrady-p-e-sme-r-52908b46",
    "sf_id": null,
    "linked_site": "4402385",
-   "score": 15.3,
+   "score": 15.2,
    "reasons": [
     {
      "id": "site:pmccrady@titanamerica.com:4402385",
      "type": "site_signal",
      "text": "Best-placed contact for D M Conner Sand Co (VA) - Hours up +83% year over year (10 employees)",
      "date": "2026-09-30",
-     "points": 15.3,
+     "points": 15.2,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2432,14 +2391,14 @@
    "linkedin": "http://www.linkedin.com/in/tracy-burke-13399616",
    "sf_id": null,
    "linked_site": "4402385",
-   "score": 15.3,
+   "score": 15.2,
    "reasons": [
     {
      "id": "site:tburke@titanamerica.com:4402385",
      "type": "site_signal",
      "text": "Best-placed contact for D M Conner Sand Co (VA) - Hours up +83% year over year (10 employees)",
      "date": "2026-09-30",
-     "points": 15.3,
+     "points": 15.2,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2457,14 +2416,14 @@
    "linkedin": "http://www.linkedin.com/sales/lead/ACwAAADJqEABIw5NpzR471UP5E2NDu6ENnQIPUQ",
    "sf_id": null,
    "linked_site": "4400081",
-   "score": 14.9,
+   "score": 14.8,
    "reasons": [
     {
      "id": "site:nick.dibartolo@rogersgroupinc.com:4400081",
      "type": "site_signal",
      "text": "Best-placed contact for Flatrock Quarry (VA) - Hours up +51% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 14.9,
+     "points": 14.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2507,14 +2466,14 @@
    "linkedin": "http://www.linkedin.com/in/timstout",
    "sf_id": null,
    "linked_site": "1519948",
-   "score": 14.1,
+   "score": 14.0,
    "reasons": [
     {
      "id": "site:tstout@rogersgroupinc.com:1519948",
      "type": "site_signal",
      "text": "Best-placed contact for Smith Farm Mine (KY) - Hours up +70% year over year (14 employees)",
      "date": "2026-09-30",
-     "points": 14.1,
+     "points": 14.0,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2532,14 +2491,14 @@
    "linkedin": "http://www.linkedin.com/in/brian-pace-a8197035",
    "sf_id": null,
    "linked_site": "100130",
-   "score": 13.5,
+   "score": 13.4,
    "reasons": [
     {
      "id": "site:paceb@vmcmail.com:100130",
      "type": "site_signal",
      "text": "Best-placed contact for Scottsboro Quarry (AL) - Hours up +67% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 13.5,
+     "points": 13.4,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2557,14 +2516,14 @@
    "linkedin": "http://www.linkedin.com/in/brigette-wilson-42173011",
    "sf_id": null,
    "linked_site": "100130",
-   "score": 13.5,
+   "score": 13.4,
    "reasons": [
     {
      "id": "site:wilsonb@vmcmail.com:100130",
      "type": "site_signal",
      "text": "Best-placed contact for Scottsboro Quarry (AL) - Hours up +67% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 13.5,
+     "points": 13.4,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2582,14 +2541,14 @@
    "linkedin": "http://www.linkedin.com/in/tim-garrett-a771a415",
    "sf_id": null,
    "linked_site": "100130",
-   "score": 13.5,
+   "score": 13.4,
    "reasons": [
     {
      "id": "site:garrettt@vmcmail.com:100130",
      "type": "site_signal",
      "text": "Best-placed contact for Scottsboro Quarry (AL) - Hours up +67% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 13.5,
+     "points": 13.4,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2607,14 +2566,14 @@
    "linkedin": "http://www.linkedin.com/in/chad-bell-67230577",
    "sf_id": null,
    "linked_site": "900487",
-   "score": 13.0,
+   "score": 12.9,
    "reasons": [
     {
      "id": "site:bellchad@vmcmail.com:900487",
      "type": "site_signal",
      "text": "Best-placed contact for La Grange Quarry (GA) - Hours up +49% year over year (32 employees)",
      "date": "2026-09-30",
-     "points": 13.0,
+     "points": 12.9,
      "first_flagged": "2026-10-10T16:52:32+00:00"
     }
    ],
@@ -2632,14 +2591,14 @@
    "linkedin": "http://www.linkedin.com/in/michael-r-mills-648948a",
    "sf_id": null,
    "linked_site": "900487",
-   "score": 13.0,
+   "score": 12.9,
    "reasons": [
     {
      "id": "site:michaelm@vmcmail.com:900487",
      "type": "site_signal",
      "text": "Best-placed contact for La Grange Quarry (GA) - Hours up +49% year over year (32 employees)",
      "date": "2026-09-30",
-     "points": 13.0,
+     "points": 12.9,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2657,14 +2616,14 @@
    "linkedin": "http://www.linkedin.com/in/scott-alexander-62769232",
    "sf_id": null,
    "linked_site": "4104631",
-   "score": 12.8,
+   "score": 12.7,
    "reasons": [
     {
      "id": "site:salexander@acgmaterials.com:4104631",
      "type": "site_signal",
      "text": "Best-placed contact for Hanna's Bend Plant (TX) - Hours up +51% year over year (18 employees)",
      "date": "2026-09-30",
-     "points": 12.8,
+     "points": 12.7,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2682,14 +2641,14 @@
    "linkedin": "http://www.linkedin.com/in/toby-knott-14697b5",
    "sf_id": null,
    "linked_site": "1100070",
-   "score": 12.8,
+   "score": 12.7,
    "reasons": [
     {
      "id": "site:toby.knott@heidelbergmaterials.com:1100070",
      "type": "site_signal",
      "text": "Best-placed contact for Romeo Quarry (IL) - Hours up +46% year over year (33 employees)",
      "date": "2026-09-30",
-     "points": 12.8,
+     "points": 12.7,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2707,14 +2666,14 @@
    "linkedin": "http://www.linkedin.com/in/travis-canfield-a7719470",
    "sf_id": null,
    "linked_site": "4201978",
-   "score": 12.8,
+   "score": 12.7,
    "reasons": [
     {
      "id": "site:travis.canfield@stakerparson.com:4201978",
      "type": "site_signal",
      "text": "Best-placed contact for Lehi Peck (UT) - Hours up +40% year over year (17 employees)",
      "date": "2026-09-30",
-     "points": 12.8,
+     "points": 12.7,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2732,14 +2691,14 @@
    "linkedin": "http://www.linkedin.com/in/dylan-walters-353bb6a",
    "sf_id": null,
    "linked_site": "900063",
-   "score": 12.7,
+   "score": 12.6,
    "reasons": [
     {
      "id": "site:brynaman@comcast.net:900063",
      "type": "site_signal",
      "text": "Best-placed contact for Lithonia/Pine Mountain Quarry (GA) - Hours up +42% year over year (25 employees)",
      "date": "2026-09-30",
-     "points": 12.7,
+     "points": 12.6,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2757,14 +2716,14 @@
    "linkedin": "http://www.linkedin.com/in/elliott-botzis-154960142",
    "sf_id": null,
    "linked_site": "3800704",
-   "score": 12.7,
+   "score": 12.6,
    "reasons": [
     {
      "id": "site:botzise@vmcmail.com:3800704",
      "type": "site_signal",
      "text": "Best-placed contact for North Myrtle Beach Quarry (SC) - Hours up +38% year over year (35 employees)",
      "date": "2026-09-30",
-     "points": 12.7,
+     "points": 12.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2782,14 +2741,14 @@
    "linkedin": "http://www.linkedin.com/in/hdupree",
    "sf_id": null,
    "linked_site": "3100557",
-   "score": 12.4,
+   "score": 12.3,
    "reasons": [
     {
      "id": "site:heather.dupree@crh.com:3100557",
      "type": "site_signal",
      "text": "Best-placed contact for Dillsboro Quarry (NC) - Hours up +29% year over year (27 employees)",
      "date": "2026-09-30",
-     "points": 12.4,
+     "points": 12.3,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2807,14 +2766,14 @@
    "linkedin": "http://www.linkedin.com/in/mike-tornquist-13576964",
    "sf_id": null,
    "linked_site": "4404624",
-   "score": 12.3,
+   "score": 12.2,
    "reasons": [
     {
      "id": "site:mtornquist@us-concrete.com:4404624",
      "type": "site_signal",
      "text": "Best-placed contact for STAFFORD (VA) - Hours up +32% year over year (37 employees)",
      "date": "2026-09-30",
-     "points": 12.3,
+     "points": 12.2,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2832,14 +2791,14 @@
    "linkedin": "http://www.linkedin.com/in/stephen-render-869a5089",
    "sf_id": null,
    "linked_site": "4404624",
-   "score": 12.3,
+   "score": 12.2,
    "reasons": [
     {
      "id": "site:renders@vmcmail.com:4404624",
      "type": "site_signal",
      "text": "Best-placed contact for STAFFORD (VA) - Hours up +32% year over year (37 employees)",
      "date": "2026-09-30",
-     "points": 12.3,
+     "points": 12.2,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -2857,14 +2816,14 @@
    "linkedin": "http://www.linkedin.com/in/ronnie-walker-a9b00881",
    "sf_id": null,
    "linked_site": "3100088",
-   "score": 12.2,
+   "score": 12.1,
    "reasons": [
     {
      "id": "site:ronnie.walker@vulcanmaterials.com:3100088",
      "type": "site_signal",
      "text": "Best-placed contact for STOKESDALE QUARRY (NC) - Hours up +32% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 12.2,
+     "points": 12.1,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
