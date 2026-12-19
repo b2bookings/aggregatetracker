@@ -172,17 +172,6 @@
   "name": "Amrize Crusher #2",
   "state": "AZ"
  },
- "new:203415": {
-  "id": "new:203415",
-  "first_seen": "2026-10-05T14:10:29+00:00",
-  "type": "new_site",
-  "status": "Temporarily Idled",
-  "date": "2025-12-17",
-  "company": "Vulcan Materials",
-  "mine_id": "203415",
-  "name": "Gila 240",
-  "state": "AZ"
- },
  "controller:203431:2026-08-05": {
   "id": "controller:203431:2026-08-05",
   "first_seen": "2026-10-05T14:10:29+00:00",
@@ -5738,5 +5727,93 @@
   "mine_id": "4503538",
   "name": "Kiona Quarry",
   "state": "WA"
+ },
+ "status:102523:NonProducing:2026-12-09": {
+  "id": "status:102523:NonProducing:2026-12-09",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "NonProducing",
+  "date": "2026-12-09",
+  "company": "Vulcan Materials",
+  "mine_id": "102523",
+  "name": "GUNTERSVILLE QUARRY",
+  "state": "AL"
+ },
+ "status:600251:Temporarily Idled:2026-12-11": {
+  "id": "status:600251:Temporarily Idled:2026-12-11",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-11",
+  "company": "CRH/Oldcastle",
+  "mine_id": "600251",
+  "name": "Granby Notch Pit",
+  "state": "CT"
+ },
+ "status:600654:Temporarily Idled:2026-12-11": {
+  "id": "status:600654:Temporarily Idled:2026-12-11",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-11",
+  "company": "CRH/Oldcastle",
+  "mine_id": "600654",
+  "name": "Griswold Sand & Gravel",
+  "state": "CT"
+ },
+ "status:1700582:Temporarily Idled:2026-12-15": {
+  "id": "status:1700582:Temporarily Idled:2026-12-15",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-15",
+  "company": "CRH/Oldcastle",
+  "mine_id": "1700582",
+  "name": "Poland Crushed Stone C610",
+  "state": "ME"
+ },
+ "status:3000893:Abandoned:2026-12-10": {
+  "id": "status:3000893:Abandoned:2026-12-10",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-10",
+  "company": "Heidelberg Materials",
+  "mine_id": "3000893",
+  "name": "VICTOR (P444)",
+  "state": "NY"
+ },
+ "status:3002754:Abandoned:2026-12-09": {
+  "id": "status:3002754:Abandoned:2026-12-09",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-09",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3002754",
+  "name": "Howard Plant",
+  "state": "NY"
+ },
+ "status:4104374:Abandoned:2026-12-15": {
+  "id": "status:4104374:Abandoned:2026-12-15",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-15",
+  "company": "Amrize",
+  "mine_id": "4104374",
+  "name": "Deware Pit",
+  "state": "TX"
+ },
+ "status:4202490:Abandoned:2026-12-14": {
+  "id": "status:4202490:Abandoned:2026-12-14",
+  "first_seen": "2026-12-19T16:27:58+00:00",
+  "type": "status_change",
+  "status": "Abandoned",
+  "date": "2026-12-14",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4202490",
+  "name": "REDMOND PIT",
+  "state": "UT"
  }
 }
