@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:45:47+00:00",
+ "generated_at": "2026-12-21T20:11:09+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
@@ -896,7 +896,7 @@
    "company_news": [],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-21T19:45:47+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Amrize",
@@ -1304,7 +1304,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-21T19:45:47+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Summit Materials",
@@ -1501,7 +1501,7 @@
    ],
    "first_flagged": "2026-10-26T16:33:44+00:00",
    "latest_signal_at": "2026-12-21T19:45:47+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "CalPortland",
@@ -1976,7 +1976,7 @@
    ],
    "first_flagged": "2026-12-21T19:45:47+00:00",
    "latest_signal_at": "2026-12-21T19:45:47+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "email": "jaime.hill@amrize.com",

@@ -406,6 +406,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESzAEBxCJF16vStltUsccJU1Rn7OMSkA-Bgl4CpRiAg-ZgIj5Zbo_Jhg1-CgGMXHZq9snI1onVXcA0bt2C9C4pHYCYjm4G5MYUJ5Lh6qH2K-B3fqkuXw-OswsV0EyDyYedWWnjTf7orbR5z_G3Vm4U_XbjL6or44r4vMvPNAx5rS_axrVdFuzgTyYVtPaFAtWGSCFrFSOpUg_NaVTmJX5CaOnI6UtfuUEkJJ1Cl4Hft83uvvNzFrPeEQFde9f79UTyBk6pSpK26ayWumOZOSM&sa=U&uoh=3&ved=2ahUKEwiXnfXArN6YAxUymGoFHUA2AlcQxfQBegQIBRAC&usg=AOvVaw2YIDnx3DZju9bq2BBiD7MT",
      "publisher": "The Globe and Mail"
+    },
+    {
+     "url": "https://www.agg-net.com/news/vulcan-materials-announce-retirement-of-chairman-tom-hill",
+     "publisher": "Agg-Net"
     }
    ]
   },
@@ -650,6 +654,14 @@
     {
      "url": "https://www.globalcement.com/news/21616-amrize-breaks-ground-on-columbus-cement-terminal",
      "publisher": "Global Cement"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESlgEBxCJF17G2AlapfpVY8h7K4FNDnLmFC7CcSNu_xHzOFiP0cly1n7m-K7XYgzpg-pEaEqYFtv80awq4f_aXZFMXIQRZgzl0hZwT45V4x3H2EV3P7Ikvmba9rWVcczNciWGNG_MWN8O158Z9-pXrCCXYiIQT-tw2uwyv_wrp3jnpkpzB6pENZfBzOwp6MesATKW4_9g0WVk&sa=U&uoh=3&ved=2ahUKEwiYq6LmpuWYAxVmAYAAHRMECfUQxfQBegQICxAC&usg=AOvVaw0PwPPrPdbOaZAFNgvTqaJW",
+     "publisher": "CemNet.com"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAEStwEBxCJF15Fl2l0HwfiKap3GL5G4hj9rDRecOreYHlX4_NCmrkRe-kS_JyxSTkjkmd6U4C1VPlU8pTQpGi4QLaIqBpsehHVek_4sjwnQHkX6jG7Z5ku0616oBJS9SCEaYOopnCROZrrDp_2nqvUIxrIUiooWnLPa4WAXD8guwcAkvCxx1W1Flzmf2-fAoBum8J64DMsICYc2Lsm3bRjWW2t_5edxUzHgKHtAWdXoyak6kZPVypHcTBs&sa=U&uoh=3&ved=2ahUKEwiYq6LmpuWYAxVmAYAAHRMECfUQxfQBegQIDBAC&usg=AOvVaw2d__3JqQWyJDTJtciVIoOA",
+     "publisher": "AD HOC NEWS"
     }
    ]
   },
@@ -1377,7 +1389,17 @@
    "source": "https://hoodline.com/2026/12/shawnee-neighbors-fight-106-acre-gravel-pit-planned-behind-their-homes/",
    "publisher": "Hoodline",
    "found_by": "research",
-   "first_seen": "2026-12-21T19:44:46+00:00"
+   "first_seen": "2026-12-21T19:44:46+00:00",
+   "also_reported_by": [
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESnwEBxCJF1wwzdf3CbsPOhG8t1n35pAd5YZpCOGjg8aHTb4mSDE7tMsHjVVDqD8Szmmcu7OQ0MpFlXSpQeSlhIcAj4P6QoL7abLSH2d24hg7Tnku43AoGKvAUjgBra8CsQLAMKO9LO5hTNa_2upJoQVP1RA6nOs6yUu-GnpCctKUVgXWSQ-AGsNYclBoSTBT1XsjbSmoKONe5UhsnISe6iC0&sa=U&uoh=3&ved=2ahUKEwit7MTwpuWYAxVUm-EIHVqeEQ0QxfQBegQIBxAC&usg=AOvVaw3HofJQ1HFOouxBK_1AOh7U",
+     "publisher": "KMBC"
+    },
+    {
+     "url": "https://www.google.com/url?opi=89978449&q=CAESoAEBxCJF15gWTtWzPnAu0mjZKNhbFbFuQEbf_TK3HHRJY-E1Dp3-E8RGjFev1u51CwfYqNimnPlN0anu9RC4pLzQ61oYx6xww3GbhO-FqAgSN8jdOEUOR1YXs8J_IZcNCCu7zGV4iTwgPum9h3zQ63wPAXTWV5bf7rhYvvhp3OhHr_qNH8mm9ujJcz74-hSIOMss8mKdY7ATdlp_C4eF6PhP&sa=U&uoh=3&ved=2ahUKEwit7MTwpuWYAxVUm-EIHVqeEQ0QxfQBegQICBAC&usg=AOvVaw351qdMOXy9ky8V21KBv3Np",
+     "publisher": "Hoodline"
+    }
+   ]
   },
   {
    "headline": "Nevada Cement advances EIR for Stockton distribution terminal expansion in California",
