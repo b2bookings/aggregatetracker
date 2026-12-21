@@ -646,6 +646,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESpAEBxCJF1-_sME5G6K85mZDdL2O3rosyS6cOl4FkIlBhNpw08jGTB_ixM70H3uneBtvGIFJsjFXGMwIw69chB0ChYmh5xoEPfNq0kxYbY57cG_hvMWjl1aqNmgHfOr5OKOX3TVp-WQ9urzLbSbwu3PjZkICu6CvzB3XQeBXtz2mwpG0UxkrsZto8-U3F5Lg5FwCA80XGEAMu3S_ZcL5Rw3BJ3upwQw&sa=U&uoh=3&ved=2ahUKEwiKrIbGrN6YAxWkhSsGHfNgIdkQxfQBegQIBhAC&usg=AOvVaw0-i3CZBrUXRH03M7aBOPmm",
      "publisher": "Concrete Products"
+    },
+    {
+     "url": "https://www.globalcement.com/news/21616-amrize-breaks-ground-on-columbus-cement-terminal",
+     "publisher": "Global Cement"
     }
    ]
   },
@@ -759,6 +763,20 @@
   }
  ],
  "Titan America": [
+  {
+   "headline": "Titan America outlines capacity and pit reserve expansion plans at Pennsuco and Roanoke",
+   "date": "2026-12-08",
+   "summary": "In a December 2026 investor presentation, Titan America detailed plans to expand cement production capacity at its Pennsuco and Roanoke plants by 2030, alongside aggregate pit reserve expansions and mineral recovery at Pennsuco.",
+   "sales_angle": "Reach out to Titan America's operations team at Pennsuco to pitch contract pit expansion, overburden stripping, and specialized mineral recovery services.",
+   "signal_type": "expansion",
+   "strength": 3,
+   "verified": true,
+   "needs_source_check": true,
+   "source": "https://ir.titanamerica.com/",
+   "publisher": "Titan America Investor Relations",
+   "found_by": "research",
+   "first_seen": "2026-12-21T19:44:46+00:00"
+  },
   {
    "headline": "Titan America invests $30M in Pennsylvania fly ash beneficiation facility",
    "date": "2026-12-08",
@@ -1179,6 +1197,14 @@
     {
      "url": "https://investors.kniferiver.com/news/news-details/2026/Knife-River-Acquires-CalPortland-Construction-in-California/default.aspx",
      "publisher": "Business Wire"
+    },
+    {
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjLnyK80M_4z4_ycg7FAZgzFgI5AjqIJewiU-qvpwroY0IP0XbttIoltQFCuofn6vefGoD_Da4W_63ak8IokKuJcGqwEpDO5QtHXIJSzJgVw5YuPtSPSZzisqX-9dXsXebFCx0waCwf2bGcAsXjvlNRFdx82uUaKaeafV82bLbx0mJiySNisq21CJWa-7tgl7T3zlDNN-iFaYbmTEM",
+     "publisher": "International Cement Review"
+    },
+    {
+     "url": "https://cementbrief.online/states/ca/",
+     "publisher": "Cement Brief"
     }
    ]
   },
@@ -1339,6 +1365,20 @@
   }
  ],
  "Eagle Materials": [
+  {
+   "headline": "Eagle Materials subsidiary seeks permit for proposed 106-acre sand and gravel pit in Shawnee, Kansas",
+   "date": "2026-12-16",
+   "summary": "Eagle Materials subsidiary KC Aggregate LLC has submitted a special use permit application to develop a 106-acre sand and gravel excavation operation in western Shawnee, Kansas. The project faces neighborhood opposition and the Shawnee Planning Commission is expected to consider the permit at its January 4, 2027 meeting.",
+   "sales_angle": "Monitor the upcoming Shawnee Planning Commission hearing in January to engage Eagle Materials early on site preparation, overburden stripping, and civil earthworks if the permit moves forward.",
+   "signal_type": "new_site",
+   "strength": 3,
+   "verified": true,
+   "needs_source_check": false,
+   "source": "https://hoodline.com/2026/12/shawnee-neighbors-fight-106-acre-gravel-pit-planned-behind-their-homes/",
+   "publisher": "Hoodline",
+   "found_by": "research",
+   "first_seen": "2026-12-21T19:44:46+00:00"
+  },
   {
    "headline": "Nevada Cement advances EIR for Stockton distribution terminal expansion in California",
    "date": "2026-10-22",
