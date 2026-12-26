@@ -5815,5 +5815,126 @@
   "mine_id": "4202490",
   "name": "REDMOND PIT",
   "state": "UT"
+ },
+ "status:600393:Temporarily Idled:2026-12-18": {
+  "id": "status:600393:Temporarily Idled:2026-12-18",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-18",
+  "company": "CRH/Oldcastle",
+  "mine_id": "600393",
+  "name": "Jewett City",
+  "state": "CT"
+ },
+ "status:3000055:Active:2026-12-17": {
+  "id": "status:3000055:Active:2026-12-17",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-17",
+  "company": "Heidelberg Materials",
+  "mine_id": "3000055",
+  "name": "Stafford Quarry",
+  "state": "NY"
+ },
+ "status:3000110:Active:2026-12-18": {
+  "id": "status:3000110:Active:2026-12-18",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-18",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3000110",
+  "name": "Oxbow Pit 41",
+  "state": "NY"
+ },
+ "status:3000938:Active:2026-12-18": {
+  "id": "status:3000938:Active:2026-12-18",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-18",
+  "company": "Heidelberg Materials",
+  "mine_id": "3000938",
+  "name": "Phelps Mine",
+  "state": "NY"
+ },
+ "status:3000974:Active:2026-12-21": {
+  "id": "status:3000974:Active:2026-12-21",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-21",
+  "company": "Heidelberg Materials",
+  "mine_id": "3000974",
+  "name": "Bath",
+  "state": "NY"
+ },
+ "status:3001289:Active:2026-12-17": {
+  "id": "status:3001289:Active:2026-12-17",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Active",
+  "date": "2026-12-17",
+  "company": "CRH/Oldcastle",
+  "mine_id": "3001289",
+  "name": "Knight Settlement Sand & Gravel LLC",
+  "state": "NY"
+ },
+ "controller:3800007:2026-10-30": {
+  "id": "controller:3800007:2026-10-30",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "controller_change",
+  "controller": "Heidelberg Materials AG",
+  "date": "2026-10-30",
+  "company": "Heidelberg Materials",
+  "mine_id": "3800007",
+  "name": "HM Southeast Cement",
+  "state": "SC"
+ },
+ "controller:3800693:2026-10-30": {
+  "id": "controller:3800693:2026-10-30",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "controller_change",
+  "controller": "Heidelberg Materials AG",
+  "date": "2026-10-30",
+  "company": "Heidelberg Materials",
+  "mine_id": "3800693",
+  "name": "Washie Road Sand Mine",
+  "state": "SC"
+ },
+ "controller:4105768:2026-12-02": {
+  "id": "controller:4105768:2026-12-02",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "controller_change",
+  "controller": "Summit Materials LLC",
+  "date": "2026-12-02",
+  "company": "Summit Materials",
+  "mine_id": "4105768",
+  "name": "Hanna's North",
+  "state": "TX"
+ },
+ "status:4300185:Temporarily Idled:2026-12-18": {
+  "id": "status:4300185:Temporarily Idled:2026-12-18",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-18",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4300185",
+  "name": "NEW HAVEN CRUSHED STONE C600",
+  "state": "VT"
+ },
+ "status:4300643:Temporarily Idled:2026-12-17": {
+  "id": "status:4300643:Temporarily Idled:2026-12-17",
+  "first_seen": "2026-12-26T17:15:43+00:00",
+  "type": "status_change",
+  "status": "Temporarily Idled",
+  "date": "2026-12-17",
+  "company": "CRH/Oldcastle",
+  "mine_id": "4300643",
+  "name": "Pike Industries Inc-Williamstown",
+  "state": "VT"
  }
 }
