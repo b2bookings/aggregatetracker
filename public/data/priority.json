@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:39:17+00:00",
+ "generated_at": "2026-12-28T21:28:38+00:00",
  "accounts": [
   {
    "company": "CRH/Oldcastle",
@@ -1230,7 +1230,7 @@
    ],
    "first_flagged": "2026-11-02T20:02:55+00:00",
    "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Amrize",
@@ -1544,7 +1544,7 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Carmeuse",
@@ -2359,7 +2359,7 @@
    ],
    "first_flagged": "2026-12-28T20:39:17+00:00",
    "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "email": "danderson@calportland.com",
@@ -2384,7 +2384,7 @@
    ],
    "first_flagged": "2026-12-28T20:39:17+00:00",
    "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "email": "ktanase@calportland.com",
@@ -2409,7 +2409,7 @@
    ],
    "first_flagged": "2026-12-28T20:39:17+00:00",
    "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": true
+   "is_new": false
   },
   {
    "email": "nick.dibartolo@rogersgroupinc.com",
