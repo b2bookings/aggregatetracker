@@ -3267,5 +3267,26 @@
    "serper": 0.055,
    "total": 0.1266
   }
+ },
+ {
+  "at": "2026-12-28T20:39:17+00:00",
+  "steps": "research,priority",
+  "models": {
+   "gemini-3.8-flash": {
+    "calls": 16,
+    "input_tokens": 50390,
+    "output_tokens": 36099,
+    "cost_usd": 0.1732
+   }
+  },
+  "gemini_searches": 6,
+  "gemini_searches_billable": 0,
+  "serper_queries": 0,
+  "cost_usd": {
+   "models": 0.1732,
+   "gemini_search": 0.0,
+   "serper": 0.0,
+   "total": 0.1732
+  }
  }
 ]
