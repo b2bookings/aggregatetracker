@@ -49,6 +49,10 @@
     {
      "url": "https://www.google.com/url?opi=89978449&q=CAESpAEBxCJF18Y-tlZFDMjO0ZJR8J--JZ6unaCmGGV3D9s7QcqPM4umJm_Z1AIg88FBEv-1GgaZgWXphyvrWobNxWwOyFwQRnth1AdVu4-57ObXrScWguijkbmk0L_4te2fwNd2d4JyshKyM0WMw0XENf0rym7YDg0Z_OX51t3b6Dol3j8XaRB3B-_fzPnFro9rX0uyTcqFx0_hDDnYklUzT-FuSuuPog&sa=U&uoh=3&ved=2ahUKEwiDta3E1t2YAxXPk68BHTKUDJIQxfQBegQIDBAC&usg=AOvVaw3vrqWsrLs3gOxOnhxnGwPU",
      "publisher": "AD HOC NEWS"
+    },
+    {
+     "url": "https://scanx.trade/stock-market-news/companies/crh-appoints-antonio-carrillo-rule-board-effective-jan-1-2027/58455505",
+     "publisher": "scanx.trade"
     }
    ]
   },
@@ -225,6 +229,20 @@
   }
  ],
  "Vulcan Materials": [
+  {
+   "headline": "Vulcan Materials schedules community meeting for proposed $30M Fairfield County quarry",
+   "date": "2026-12-30",
+   "summary": "Vulcan Materials will host a January 14 drop-in meeting for neighbors regarding its proposed 936-acre quarry off Old River Road near Ridgeway in Fairfield County, South Carolina. The $30 million project secured a U.S. Army Corps of Engineers permit to advance development of an initial 58-acre pit.",
+   "sales_angle": "Contact Vulcan's Southeast project development team to position turnkey overburden stripping and initial civil earthmoving services as site preparation approaches.",
+   "signal_type": "new_site",
+   "strength": 4,
+   "verified": true,
+   "needs_source_check": false,
+   "source": "https://www.wltx.com/article/money/business/company-planning-fairfield-county-quarry-meet-neighbors-federal-permit/101-b2e57fc7-a704-4bd4-a962-3d458cd3f53d",
+   "publisher": "WLTX",
+   "found_by": "news",
+   "first_seen": "2026-12-30T20:59:06+00:00"
+  },
   {
    "headline": "Vulcan Materials Announces Retirement of Chairman Tom Hill; CEO Ronnie Pruitt Named Successor",
    "date": "2026-12-11",
