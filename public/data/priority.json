@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T21:32:40+00:00",
+ "generated_at": "2027-01-02T03:00:08+00:00",
  "accounts": [
   {
    "company": "Vulcan Materials",
-   "score": 133.8,
+   "score": 131.5,
    "flagged_site_count": 16,
    "sites": [
     {
@@ -12,14 +12,14 @@
      "company": "Vulcan Materials",
      "state": "CA",
      "county": "Santa Clara",
-     "score": 43.7,
+     "score": 43.5,
      "reasons": [
       {
        "id": "status:405987:Active:2026-11-30",
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-11-30",
-       "points": 17.3,
+       "points": 17.1,
        "first_flagged": "2026-12-05T19:49:16+00:00"
       },
       {
@@ -51,7 +51,7 @@
      "company": "Vulcan Materials",
      "state": "TN",
      "county": "Marion",
-     "score": 28.5,
+     "score": 28.4,
      "reasons": [
       {
        "id": "ramp:4003605:2026Q3",
@@ -74,7 +74,7 @@
        "type": "controller_change",
        "text": "Ownership changed - controller now Vulcan Materials Company",
        "date": "2026-08-19",
-       "points": 6.3,
+       "points": 6.2,
        "first_flagged": "2026-10-05T14:13:10+00:00"
       }
      ],
@@ -183,7 +183,7 @@
      "type": "company_news",
      "text": "Vulcan Materials schedules community meeting for proposed $30M Fairfield County quarry",
      "date": "2026-12-30",
-     "points": 30.0,
+     "points": 29.0,
      "source": "https://www.wltx.com/article/money/business/company-planning-fairfield-county-quarry-meet-neighbors-federal-permit/101-b2e57fc7-a704-4bd4-a962-3d458cd3f53d",
      "sales_angle": "Contact Vulcan's Southeast project development team to position turnkey overburden stripping and initial civil earthmoving services as site preparation approaches.",
      "first_flagged": "2026-12-30T20:59:45+00:00"
@@ -193,7 +193,7 @@
      "type": "company_news",
      "text": "Vulcan Materials Announces Retirement of Chairman Tom Hill; CEO Ronnie Pruitt Named Successor",
      "date": "2026-12-11",
-     "points": 8.0,
+     "points": 7.7,
      "source": "https://www.google.com/url?opi=89978449&q=CAESpwEBxCJF1wVweBUSEzgta66-FpYWvDxQ7mHcGfy1K6L9u20iUW9zEIZBSzMXylRo5H6MXNLZN8ljvlMpB2pPK2r9ruQZaoiwq6Piyqr4X3kQCCno1yES4AwRFMroIt0c5YJ3fL71RrOzF5ZjNOF_pHBLLOkR1vrjMDCjTYwkNuygcbKnauwnb4qbpb-dneYGJdQQxHcmY5zrOWGyPOd6yxQRLap1xzHNeQ&sa=U&uoh=3&ved=2ahUKEwjan6uZsNeYAxXrLFkFHdMHLzgQxfQBegQIChAC&usg=AOvVaw3fjusz4SKlBm6fMrbgkv-u",
      "sales_angle": "Reach out to Vulcan executive leadership to reaffirm vendor relationships and introduce contract mining support during the board-level leadership transition.",
      "first_flagged": "2026-12-16T07:16:45+00:00"
@@ -203,7 +203,7 @@
      "type": "company_news",
      "text": "Citizen group challenges air permit for Vulcan's planned Burnet County quarry",
      "date": "2026-12-07",
-     "points": 7.0,
+     "points": 6.8,
      "source": "https://www.dailytrib.com/2026/12/07/burnet-group-challenges-state-agency-on-quarrys-air-quality-permit/",
      "sales_angle": "Track the outcome of the contested permit timeline to pitch site development and overburden removal support when construction clears regulatory hurdles.",
      "first_flagged": "2026-12-08T03:55:13+00:00"
@@ -213,7 +213,7 @@
      "type": "company_news",
      "text": "Knox County BZA upholds zoning approval for Vulcan Materials quarry expansion",
      "date": "2026-11-19",
-     "points": 5.8,
+     "points": 5.6,
      "source": "https://app.govly.com/public/meetings/130710",
      "sales_angle": "Connect with Vulcan's Southeast regional team to monitor site planning and position contract earthmoving and overburden services ahead of eventual quarry development.",
      "first_flagged": "2026-11-30T23:14:47+00:00"
@@ -223,7 +223,7 @@
      "type": "company_news",
      "text": "Appeal filed against Vulcan Materials' 20-year mining permit extension in Yolo County",
      "date": "2026-12-04",
-     "points": 3.2,
+     "points": 3.1,
      "source": "https://www.google.com/url?opi=89978449&q=CAEStQEBxCJF1wTPA8ieqZVv5FODOGqI0p6oac_zkrP2lg5h5_Te3ZHb7aKecQn6pWA-mlSVmjyE1Ck9LCRMVa0IkxbMFXrXBfjI_DGzs3IymHTNPMdJ-n6QTHe6rIgPmds7P7VUVI5LEvvhtKJPl1A0wcXHFXoq4_6KgND6eU6zjD6xAQOTiEQ5OJ7ysUOB3ccM3YfVqZ2eIhG0sOXuew-iiGFpLye3-p4CtyMKhhrD8P77VrnTjWG_&sa=U&uoh=3&ved=2ahUKEwirvN3PwLqYAxUnkIkEHTpmIUwQxfQBegQIDRAC&usg=AOvVaw2AFeSSUA9qPvM5agvK9vor",
      "sales_angle": "Connect with Vulcan's Northern California operations team as permit appeals may alter development schedules or require contractor support to maximize production within compliant pit footprints.",
      "first_flagged": "2026-12-04T19:43:42+00:00"
@@ -235,7 +235,7 @@
   },
   {
    "company": "CRH/Oldcastle",
-   "score": 131.9,
+   "score": 130.0,
    "flagged_site_count": 23,
    "sites": [
     {
@@ -244,14 +244,14 @@
      "company": "CRH/Oldcastle",
      "state": "MO",
      "county": "Adair",
-     "score": 55.6,
+     "score": 55.1,
      "reasons": [
       {
        "id": "status:2302619:Active:2026-12-01",
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-12-01",
-       "points": 17.5,
+       "points": 17.3,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       },
       {
@@ -259,7 +259,7 @@
        "type": "controller_change",
        "text": "Ownership changed - controller now CRH PLC",
        "date": "2026-10-29",
-       "points": 14.3,
+       "points": 14.2,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -267,7 +267,7 @@
        "type": "status_change",
        "text": "MSHA status changed to New Mine",
        "date": "2026-10-13",
-       "points": 11.9,
+       "points": 11.8,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       },
       {
@@ -275,7 +275,7 @@
        "type": "new_site",
        "text": "New site on MSHA record (New Mine)",
        "date": "2026-10-13",
-       "points": 11.9,
+       "points": 11.8,
        "first_flagged": "2026-11-07T17:20:41+00:00"
       }
      ],
@@ -290,14 +290,14 @@
      "company": "CRH/Oldcastle",
      "state": "MO",
      "county": "Cooper",
-     "score": 52.8,
+     "score": 52.2,
      "reasons": [
       {
        "id": "new:2302623",
        "type": "new_site",
        "text": "New site on MSHA record (Active)",
        "date": "2026-12-01",
-       "points": 21.0,
+       "points": 20.7,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       },
       {
@@ -305,7 +305,7 @@
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-12-01",
-       "points": 17.5,
+       "points": 17.3,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       },
       {
@@ -313,7 +313,7 @@
        "type": "controller_change",
        "text": "Ownership changed - controller now CRH PLC",
        "date": "2026-10-29",
-       "points": 14.3,
+       "points": 14.2,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       }
      ],
@@ -328,14 +328,14 @@
      "company": "CRH/Oldcastle",
      "state": "NM",
      "county": "San Juan",
-     "score": 41.1,
+     "score": 40.6,
      "reasons": [
       {
        "id": "new:2902097",
        "type": "new_site",
        "text": "New site on MSHA record (Active)",
        "date": "2026-12-01",
-       "points": 21.0,
+       "points": 20.7,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       },
       {
@@ -343,7 +343,7 @@
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-12-01",
-       "points": 17.5,
+       "points": 17.3,
        "first_flagged": "2026-12-13T03:50:34+00:00"
       },
       {
@@ -366,7 +366,7 @@
      "company": "CRH/Oldcastle",
      "state": "CT",
      "county": "New London",
-     "score": 39.6,
+     "score": 39.4,
      "reasons": [
       {
        "id": "ramp:600393:2026Q3",
@@ -381,7 +381,7 @@
        "type": "status_change",
        "text": "MSHA status changed to Temporarily Idled",
        "date": "2026-12-18",
-       "points": 12.8,
+       "points": 12.6,
        "first_flagged": "2026-12-26T17:15:43+00:00"
       },
       {
@@ -432,7 +432,7 @@
      "type": "company_news",
      "text": "Ash Grove to sell Oregon pozzolan asset to Progressive Planet for $4.3M",
      "date": "2026-12-07",
-     "points": 10.5,
+     "points": 10.2,
      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq_qKGhdpgCihFPb4u7bjGkuBv9K_En-I-LmF3_8_zLK-z1kA0-5A8cYRkYuogO1ycvXHNDJVykLjd12ESs7Mc6SFivEazD7EgX14IhvdUHhEOOXeKZ3KrH-3RWHWhJWBxPQHgqZQ6YmiZqVurJqpFPkDgrin7V8LEl8MxidrEWx8Psoaps4sUfPpGdMpplocbqdc5NYwddAh-JZqj2bM=",
      "sales_angle": "Reach out to buyer Progressive Planet and Ash Grove to offer contract mining, quarry development, and material handling services at the newly acquired Oregon deposit.",
      "first_flagged": "2026-12-15T07:22:25+00:00"
@@ -442,7 +442,7 @@
      "type": "company_news",
      "text": "Former Arcosa CEO Antonio Carrillo Rule joins CRH board",
      "date": "2026-12-11",
-     "points": 8.0,
+     "points": 7.7,
      "source": "https://www.google.com/url?opi=89978449&q=CAESegHEIkXX-UmmSt73dBgc3wUfv2g3Vx2SCVW8v145xqyqWdwGZjt1XNdi74XBGTNC2_OjH-oao7a5-FTgd-WVhYnAm6gMtwaCMjMO1PwgfuveZI_uXsWsO5YxcRqdAQj_rCAHGAWMJSx-qxytUpOpU0j9Row7TU6aqcwK&sa=U&uoh=3&ved=2ahUKEwiWn7SiuNmYAxVOJEQIHVvhL4EQxfQBegQIChAC&usg=AOvVaw1DeNivBfyjj7tLfdHI1IJf",
      "sales_angle": "Leverage existing Arcosa quarry operational relationships into broader CRH Americas contracting opportunities as legacy leadership integrates.",
      "first_flagged": "2026-12-17T02:58:51+00:00"
@@ -452,7 +452,7 @@
      "type": "company_news",
      "text": "CRH Americas Materials acquires Western Rock Resources and Columbia Northwest Recycling",
      "date": "2026-11-09",
-     "points": 4.2,
+     "points": 4.0,
      "source": "https://finance.yahoo.com/real-estate/articles/crh-americas-materials-expands-aggregates-210300488.html",
      "sales_angle": "Reach out to CRH's Pacific Northwest leadership to pitch contract mining, mobile crushing, and pit development across the newly acquired quarry operations.",
      "first_flagged": "2026-11-13T21:07:08+00:00"
@@ -462,7 +462,7 @@
      "type": "company_news",
      "text": "CRH Completes $8.5 Billion Acquisition of Arcosa",
      "date": "2026-10-23",
-     "points": 4.0,
+     "points": 3.8,
      "source": "https://www.citybiz.co/article/923489/crh-completes-8-5-billion-acquisition-of-arcosa-expanding-u-s-aggregates-and-infrastructure-business/",
      "sales_angle": "Reach out to CRH integration leadership to offer contract mining, overburden removal, and contract crushing across newly acquired Arcosa aggregate sites.",
      "first_flagged": "2026-10-23T15:44:20+00:00"
@@ -484,7 +484,7 @@
   },
   {
    "company": "Rogers Group",
-   "score": 97.4,
+   "score": 96.5,
    "flagged_site_count": 7,
    "sites": [
     {
@@ -493,7 +493,7 @@
      "company": "Rogers Group",
      "state": "TN",
      "county": "Loudon",
-     "score": 36.2,
+     "score": 36.1,
      "reasons": [
       {
        "id": "ramp:4003609:2026Q3",
@@ -516,7 +516,7 @@
        "type": "controller_change",
        "text": "Ownership changed - controller now Rogers Group Inc",
        "date": "2026-09-21",
-       "points": 9.2,
+       "points": 9.1,
        "first_flagged": "2026-10-10T16:52:32+00:00"
       }
      ],
@@ -531,14 +531,14 @@
      "company": "Rogers Group",
      "state": "TN",
      "county": "Macon",
-     "score": 35.4,
+     "score": 35.0,
      "reasons": [
       {
        "id": "new:4000030",
        "type": "new_site",
        "text": "New site on MSHA record (Active)",
        "date": "2026-11-24",
-       "points": 19.3,
+       "points": 19.1,
        "first_flagged": "2026-11-28T19:29:10+00:00"
       },
       {
@@ -546,7 +546,7 @@
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-11-24",
-       "points": 16.1,
+       "points": 15.9,
        "first_flagged": "2026-11-28T19:29:10+00:00"
       }
      ],
@@ -561,7 +561,7 @@
      "company": "Rogers Group",
      "state": "AL",
      "county": "Morgan",
-     "score": 27.9,
+     "score": 27.7,
      "reasons": [
       {
        "id": "ramp:103356:2026Q3",
@@ -584,7 +584,7 @@
        "type": "news",
        "text": "Alabama DEM issues draft NPDES discharge permit for Rogers Group Laceys Spring Quarry",
        "date": "2026-11-18",
-       "points": 4.7,
+       "points": 4.5,
        "source": "https://adem.alabama.gov/sites/default/files/2026-11/11-26statewide-npdes.html",
        "sales_angle": "Connect with Rogers Group's Alabama area manager regarding quarry water management, sediment pond excavation, and stripping services.",
        "first_flagged": "2026-11-30T23:14:47+00:00"
@@ -631,7 +631,7 @@
      "company": "Rogers Group",
      "state": "VA",
      "county": "Shenandoah",
-     "score": 25.3,
+     "score": 25.2,
      "reasons": [
       {
        "id": "ramp:4400081:2026Q3",
@@ -654,7 +654,7 @@
        "type": "controller_change",
        "text": "Ownership changed - controller now Rogers Group Inc",
        "date": "2026-06-05",
-       "points": 2.7,
+       "points": 2.6,
        "first_flagged": "2026-10-05T14:13:10+00:00"
       }
      ],
@@ -670,7 +670,7 @@
      "type": "company_news",
      "text": "Rogers Group applies for air permit for new crushing and sizing facility in Hartsville, Tennessee",
      "date": "2026-12-10",
-     "points": 15.5,
+     "points": 15.0,
      "source": "https://www.tn.gov/environment/ppo/air.html",
      "sales_angle": "Contact Rogers Group's Tennessee leadership to offer contract crushing, pit development, and overburden removal services for this planned Hartsville facility.",
      "first_flagged": "2026-12-15T07:22:25+00:00"
@@ -690,7 +690,7 @@
      "type": "company_news",
      "text": "Rogers Group pursues rezoning and annexation for 542-acre mine in North Carolina",
      "date": "2026-10-06",
-     "points": 1.4,
+     "points": 1.3,
      "source": "https://www.newlondonnc.org/",
      "sales_angle": "Contact Rogers Group greenfield project managers to introduce Turner Mining Group for site development, initial overburden removal, and pioneering services.",
      "first_flagged": "2026-10-05T15:14:01+00:00"
@@ -702,7 +702,7 @@
   },
   {
    "company": "Heidelberg Materials",
-   "score": 62.9,
+   "score": 62.2,
    "flagged_site_count": 12,
    "sites": [
     {
@@ -711,7 +711,7 @@
      "company": "Heidelberg Materials",
      "state": "NY",
      "county": "Onondaga",
-     "score": 34.5,
+     "score": 34.2,
      "reasons": [
       {
        "id": "ramp:3000060:2026Q3",
@@ -734,7 +734,7 @@
        "type": "news",
        "text": "Heidelberg Materials surges production at Jamesville Quarry to supply Micron megafab",
        "date": "2026-12-03",
-       "points": 7.7,
+       "points": 7.4,
        "source": "https://www.google.com/url?opi=89978449&q=CAES0AEBxCJF1-0s5mQy_ziRb540la1cOqHyFmc9uUchCV1y1PY_pOXyfwTDmmfNjs2HFl6t7o5BYp32_IaAZdWKcyA9o7pvQcaOuuAjty15GUh8GJVPH0S62Zq7WTEvINKrDToMstiQ3Z3ytVmHHQBlLCClNFkLWtHeFaKOTeQr3bK6fOSaAU9nhqnezLewvSGEplCIYB1ce1HhvWmdwi5fLgC4eExy2xsl3O38bJzJRPH1K-_g93wzlCX3bcf5zq57mxao9_ncoQw-SIjx4HGX6ImI&sa=U&uoh=3&ved=2ahUKEwjc2ZOkqLeYAxV3VTABHeXhOeoQxfQBegQIBBAC&usg=AOvVaw3-UvNbzch55avYvbqGEp77",
        "sales_angle": "Contact operations managers at the Jamesville Quarry to offer contract drilling, loading, and haulage support to help manage the massive surge in local project demand.",
        "first_flagged": "2026-12-03T13:20:04+00:00"
@@ -750,14 +750,14 @@
      "company": "Heidelberg Materials",
      "state": "GA",
      "county": "Hancock",
-     "score": 25.2,
+     "score": 24.4,
      "reasons": [
       {
        "id": "news:https://www.prnewswire.com/news-releases/georgia-supreme-court-declines-review-of-hanson-spur-railroad-case-302971948.html",
        "type": "news",
        "text": "Georgia Supreme Court clears Hanson Spur rail line serving Heidelberg Sparta Quarry",
        "date": "2026-12-18",
-       "points": 25.2,
+       "points": 24.4,
        "source": "https://www.prnewswire.com/news-releases/georgia-supreme-court-declines-review-of-hanson-spur-railroad-case-302971948.html",
        "sales_angle": "Reach out to Heidelberg's southeast operations team as quarry expansion and rail loading ramp up, creating opportunities for contract overburden stripping, pit development, and high-volume loadout support.",
        "first_flagged": "2026-12-21T19:45:47+00:00"
@@ -773,14 +773,14 @@
      "company": "Heidelberg Materials",
      "state": "NY",
      "county": "Ontario",
-     "score": 23.6,
+     "score": 23.3,
      "reasons": [
       {
        "id": "status:3000938:Active:2026-12-18",
        "type": "status_change",
        "text": "MSHA status changed to Active",
        "date": "2026-12-18",
-       "points": 21.3,
+       "points": 21.0,
        "first_flagged": "2026-12-26T17:15:43+00:00"
       },
       {
@@ -804,7 +804,7 @@
      "company": "Heidelberg Materials",
      "state": "WA",
      "county": "Clark",
-     "score": 23.1,
+     "score": 23.0,
      "reasons": [
       {
        "id": "ramp:4503293:2026Q3",
@@ -827,7 +827,7 @@
        "type": "news",
        "text": "Heidelberg Materials applies for portable wash screen air permit at Lewisville Pit",
        "date": "2026-10-29",
-       "points": 2.4,
+       "points": 2.3,
        "source": "https://www.swcleanair.gov/docs/permits/Final/26-3790TSD.pdf",
        "sales_angle": "Reach out to the Lewisville Pit operations management to discuss contract screening, washing, or pit production capabilities.",
        "first_flagged": "2026-11-30T23:14:47+00:00"
@@ -882,7 +882,7 @@
   },
   {
    "company": "Cemex",
-   "score": 54.0,
+   "score": 52.2,
    "flagged_site_count": 2,
    "sites": [
     {
@@ -891,14 +891,14 @@
      "company": "Cemex",
      "state": "CA",
      "county": "Fresno",
-     "score": 35.4,
+     "score": 34.3,
      "reasons": [
       {
        "id": "news:https://www.google.com/url?opi=89978449&q=CAESiwEBxCJF14Rtfj1QTTd2wutKG6QdxD32rLj73C4HVwh6XuH6kqcC7iqZ0gYHa17Tw91QNpo_tO_OH_iej81v1olX5j40982-ZyKtR3w1bTDgokIwQIGucphijJ0FnWe3_9GUql_3I8gt97Lm73u-aq1i5SySua1726Pwy6l297HohaHdemoFyAU-MCrV&sa=U&uoh=3&ved=2ahUKEwja-a6OkteYAxX6kmoFHf1RCVQQxfQBegQICRAC&usg=AOvVaw2aoZQQxnTXKrCDmd_xjl_f",
        "type": "news",
        "text": "Lawsuit challenges Fresno County approval of Cemex Rockfield Quarry deep blasting",
        "date": "2026-12-16",
-       "points": 11.8,
+       "points": 11.4,
        "source": "https://www.google.com/url?opi=89978449&q=CAESiwEBxCJF14Rtfj1QTTd2wutKG6QdxD32rLj73C4HVwh6XuH6kqcC7iqZ0gYHa17Tw91QNpo_tO_OH_iej81v1olX5j40982-ZyKtR3w1bTDgokIwQIGucphijJ0FnWe3_9GUql_3I8gt97Lm73u-aq1i5SySua1726Pwy6l297HohaHdemoFyAU-MCrV&sa=U&uoh=3&ved=2ahUKEwja-a6OkteYAxX6kmoFHf1RCVQQxfQBegQICRAC&usg=AOvVaw2aoZQQxnTXKrCDmd_xjl_f",
        "sales_angle": "Reach out to Cemex Western region management to discuss adaptable pit development and overburden removal support as legal timelines unfold.",
        "first_flagged": "2026-12-16T05:04:44+00:00"
@@ -908,7 +908,7 @@
        "type": "news",
        "text": "Fresno County supervisors approve Cemex Rockfield Quarry blasting expansion",
        "date": "2026-11-12",
-       "points": 9.6,
+       "points": 9.3,
        "source": "https://www.kvpr.org/community/2026-11-12/ignoring-warning-of-catastrophic-risk-fresno-supervisors-greenlight-blast-mine-near-san-joaquin-river",
        "sales_angle": "Reach out to Cemex's Western region operations to offer contract drilling, blasting, and overburden removal services for the newly permitted deep-pit mining operation.",
        "first_flagged": "2026-11-13T21:07:08+00:00"
@@ -918,7 +918,7 @@
        "type": "news",
        "text": "City of Fresno files second lawsuit challenging Cemex Rockfield Quarry expansion",
        "date": "2026-12-17",
-       "points": 6.1,
+       "points": 5.9,
        "source": "https://www.google.com/url?opi=89978449&q=CAESkwEBxCJF15GSC2yX0GFeTerVVA4yEych5q_o79GWa5nUE6P-B0H0ufMX3ll6_FdF76ecB0M1Yj-gjLNGtNMElUe1OUcdmLp9NoW4nDN-rA_A-WMZHbYhFPOdAH2IT41rz-mVAqh1xHp4QcSYMICdPkiIdtEwGmGWtlZKGYFOzLaC8ulixlPgAYb6DTQHJMP-qNilP8k&sa=U&uoh=3&ved=2ahUKEwibvYvJuNmYAxVQ4AIHHcqzAB8QxfQBegQIBRAC&usg=AOvVaw2Dk2ngDCD187Ht-67DvCc2",
        "sales_angle": "Track the legal pushback against Rockfield's deep blasting expansion to anticipate timeline shifts and assist Cemex with specialized overburden removal or pit development contingencies.",
        "first_flagged": "2026-12-17T02:58:51+00:00"
@@ -928,7 +928,7 @@
        "type": "news",
        "text": "Fresno County sets November appeal hearing for Cemex Rockfield Quarry deep-mining permit",
        "date": "2026-10-16",
-       "points": 2.4,
+       "points": 2.3,
        "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCqMrcbB4ZV2EtNXQXJCIZ2gL-gi3BOZPeVR7s1y6eeVs7ot9YM-LnLzxIzOYP2sKu5w5LpALuvZskKrGXHKeva_cOR6o2AOV7tl3ZBnGUWonSZlygrrHfOsHQ3qevZvDYW3L8r-_QsaIKC1T7kcdXPVzpvvOHH0t_Zqfn-CHuMpXzINQSyyG--ggXvI8i7bn3",
        "sales_angle": "Engage Cemex Western region operations leaders ahead of the November appeal hearing to position contract mining, drilling, blasting, and overburden stripping services tailored to the revised pit plan.",
        "first_flagged": "2026-10-19T16:56:10+00:00"
@@ -938,7 +938,7 @@
        "type": "news",
        "text": "Fresno County supervisors set to vote on Cemex Rockfield Quarry expansion",
        "date": "2026-11-13",
-       "points": 2.0,
+       "points": 1.9,
        "source": "https://www.yahoo.com/news/us/articles/fresno-county-supervisors-set-vote-071709371.html",
        "sales_angle": "Track the pending vote to engage Cemex leadership immediately upon approval for potential contract stripping and quarry development work.",
        "first_flagged": "2026-11-13T21:07:08+00:00"
@@ -982,14 +982,14 @@
      "company": "Cemex",
      "state": "FL",
      "county": "Miami-Dade",
-     "score": 18.7,
+     "score": 18.1,
      "reasons": [
       {
        "id": "news:https://www.yahoo.com/news/articles/one-dead-one-injured-accident-161309393.html",
        "type": "news",
        "text": "Fatal accident at Cemex facility in west Miami-Dade County leaves one dead, one injured",
        "date": "2026-12-30",
-       "points": 18.7,
+       "points": 18.1,
        "source": "https://www.yahoo.com/news/articles/one-dead-one-injured-accident-161309393.html",
        "sales_angle": "Monitor operational disruptions and regulatory reviews at the site to offer specialized contracting support during operational remediation.",
        "first_flagged": "2026-12-30T20:59:45+00:00"
@@ -1007,7 +1007,7 @@
      "type": "company_news",
      "text": "Cemex adds 237 ready-mix trucks across Texas and Florida",
      "date": "2026-12-16",
-     "points": 9.4,
+     "points": 9.1,
      "source": "https://www.gurufocus.com/news/9257930/cemex-cx-adds-237-readymix-trucks-in-houston-san-antonio-and-florida",
      "sales_angle": "Connect with Cemex regional operational leadership to pitch contract aggregate hauling and pit production services needed to feed expanded downstream ready-mix fleets.",
      "first_flagged": "2026-12-16T05:04:44+00:00"
@@ -1017,7 +1017,7 @@
      "type": "company_news",
      "text": "Maschmeyer Concrete acquires Georgia operations from Cemex unit Ready Mix USA",
      "date": "2026-11-02",
-     "points": 2.2,
+     "points": 2.1,
      "source": "https://concreteproducts.com/index.php/2026/11/02/maschmeyer-takes-bold-georgia-market-leap-with-ready-mix-usa/",
      "sales_angle": "Touch base with Cemex regional materials leadership to see if downstream divestitures in Georgia are altering quarry production schedules or opening contract hauling opportunities.",
      "first_flagged": "2026-11-02T20:45:10+00:00"
@@ -1027,7 +1027,7 @@
      "type": "company_news",
      "text": "Cemex supplies 300,000 cubic yards of concrete for LA Metro D Line extension",
      "date": "2026-10-19",
-     "points": 1.4,
+     "points": 1.3,
      "source": "https://www.businesswire.com/news/home/20261019658403/en/Cemex-Supplies-Concrete-for-Major-Los-Angeles-Metro-Expansion",
      "sales_angle": "High-volume infrastructure supply commitments in Southern California strain regional aggregate supply; reach out to regional ops to offer contract quarrying and hauling support.",
      "first_flagged": "2026-10-20T01:22:07+00:00"
@@ -1039,7 +1039,7 @@
   },
   {
    "company": "Summit Materials",
-   "score": 52.2,
+   "score": 52.1,
    "flagged_site_count": 5,
    "sites": [
     {
@@ -1167,14 +1167,14 @@
      "company": "Summit Materials",
      "state": "TX",
      "county": "Liberty",
-     "score": 21.2,
+     "score": 21.0,
      "reasons": [
       {
        "id": "controller:4105768:2026-12-02",
        "type": "controller_change",
        "text": "Ownership changed - controller now Summit Materials LLC",
        "date": "2026-12-02",
-       "points": 21.2,
+       "points": 21.0,
        "first_flagged": "2026-12-26T17:15:43+00:00"
       }
      ],
@@ -1190,81 +1190,8 @@
    "is_new": false
   },
   {
-   "company": "Titan America",
-   "score": 48.7,
-   "flagged_site_count": 1,
-   "sites": [
-    {
-     "mine_id": "4402385",
-     "name": "D M Conner Sand Co",
-     "company": "Titan America",
-     "state": "VA",
-     "county": "Augusta",
-     "score": 25.9,
-     "reasons": [
-      {
-       "id": "ramp:4402385:2026Q3",
-       "type": "ramp_up",
-       "text": "Hours up +83% year over year (10 employees)",
-       "date": "2026-09-30",
-       "points": 15.0,
-       "first_flagged": "2026-11-07T17:20:41+00:00"
-      },
-      {
-       "id": "ramp:4402385:2026Q2",
-       "type": "ramp_up",
-       "text": "Hours up +190% year over year (10 employees)",
-       "date": "2026-06-30",
-       "points": 10.9,
-       "first_flagged": "2026-10-05T14:13:10+00:00"
-      }
-     ],
-     "contacts": [
-      "kblack@titanamerica.com",
-      "pmccrady@titanamerica.com",
-      "tburke@titanamerica.com"
-     ]
-    }
-   ],
-   "company_news": [
-    {
-     "id": "cnews:https://ir.titanamerica.com/",
-     "type": "company_news",
-     "text": "Titan America outlines capacity and pit reserve expansion plans at Pennsuco and Roanoke",
-     "date": "2026-12-08",
-     "points": 10.9,
-     "source": "https://ir.titanamerica.com/",
-     "sales_angle": "Reach out to Titan America's operations team at Pennsuco to pitch contract pit expansion, overburden stripping, and specialized mineral recovery services.",
-     "first_flagged": "2026-12-21T19:45:47+00:00"
-    },
-    {
-     "id": "cnews:https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
-     "type": "company_news",
-     "text": "Titan America and Port Tampa Bay open new Berth 218",
-     "date": "2026-12-12",
-     "points": 8.3,
-     "source": "https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
-     "sales_angle": "Connect with Titan America's regional logistics leadership to explore contract material handling, transloading, and bulk aggregate hauling support tied to expanded Florida port throughput.",
-     "first_flagged": "2026-12-12T04:07:25+00:00"
-    },
-    {
-     "id": "cnews:https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M12-9HKNOj7eNuKy8GW3ksT4rzizagxDhUocgilgc9DkHD6qsoVWAY7XQu79zMHQVQE4MjGF_mpER-Xvb_D4GwLrAaq5Mo2h9ELXXaQoz_zmObLElB-SuyywJaRuN5Ecm3DaGzgexUVjR6s4nnwmanFoHdRQNwO7-Msykm2W4tpF6prho5oFjOeWAhRI11PlhQyA3N5ocmZXjHr16C5_VTk8G9sweTg_A1rI2lzWzD_Axl98u7dQANh5",
-     "type": "company_news",
-     "text": "Titan America invests $30M in Pennsylvania fly ash beneficiation facility",
-     "date": "2026-12-08",
-     "points": 3.6,
-     "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M12-9HKNOj7eNuKy8GW3ksT4rzizagxDhUocgilgc9DkHD6qsoVWAY7XQu79zMHQVQE4MjGF_mpER-Xvb_D4GwLrAaq5Mo2h9ELXXaQoz_zmObLElB-SuyywJaRuN5Ecm3DaGzgexUVjR6s4nnwmanFoHdRQNwO7-Msykm2W4tpF6prho5oFjOeWAhRI11PlhQyA3N5ocmZXjHr16C5_VTk8G9sweTg_A1rI2lzWzD_Axl98u7dQANh5",
-     "sales_angle": "Approach Titan America's project team to offer contract excavation, landfill ash reclamation, and material handling services ahead of the 2027 launch.",
-     "first_flagged": "2026-12-15T07:22:25+00:00"
-    }
-   ],
-   "first_flagged": "2026-10-05T14:13:10+00:00",
-   "latest_signal_at": "2026-12-21T19:45:47+00:00",
-   "is_new": false
-  },
-  {
    "company": "Amrize",
-   "score": 48.5,
+   "score": 47.9,
    "flagged_site_count": 2,
    "sites": [
     {
@@ -1302,14 +1229,14 @@
      "company": "Amrize",
      "state": "MN",
      "county": "Washington",
-     "score": 26.4,
+     "score": 26.0,
      "reasons": [
       {
        "id": "news:https://www.cottagegrovejournal.news/stories/grey-cloud-town-board-approves-mining-permit-discusses-new-town-hall,216494",
        "type": "news",
        "text": "Grey Cloud Town Board approves 2027 mining permit for Amrize's Larson Quarry",
        "date": "2026-12-09",
-       "points": 14.0,
+       "points": 13.6,
        "source": "https://www.cottagegrovejournal.news/stories/grey-cloud-town-board-approves-mining-permit-discusses-new-town-hall,216494",
        "sales_angle": "Reach out to Amrize's Minnesota aggregates management to offer drilling, blasting, and lower-bench excavation services under their approved 2027 mining plan.",
        "first_flagged": "2026-12-18T16:43:46+00:00"
@@ -1353,7 +1280,7 @@
      "type": "company_news",
      "text": "Amrize breaks ground on cement distribution terminal in Columbus, Ohio",
      "date": "2026-12-17",
-     "points": 9.8,
+     "points": 9.4,
      "source": "https://www.cemnet.com/News/story/182642/amrize-breaks-ground-on-ohio-cement-terminal.html",
      "sales_angle": "Engage Amrize logistics and operating leadership in the Midwest to explore bulk material handling and support services as they expand distribution infrastructure across Ohio.",
      "first_flagged": "2026-12-17T17:12:09+00:00"
@@ -1363,7 +1290,7 @@
      "type": "company_news",
      "text": "Amrize to surrender special use permit for Lancaster, New York operations",
      "date": "2026-12-05",
-     "points": 3.3,
+     "points": 3.2,
      "source": "https://www.lancasterny.gov/document-center/town-board-minutes-agendas/2026-town-board-meeting-agenda-minutes/7390-12-7-2026-tba/file.html",
      "sales_angle": "Reach out to Amrize's Northeast region to offer reclamation, site grading, and earthmoving services for the closing Lancaster location.",
      "first_flagged": "2026-12-07T23:37:46+00:00"
@@ -1374,8 +1301,81 @@
    "is_new": false
   },
   {
+   "company": "Titan America",
+   "score": 47.9,
+   "flagged_site_count": 1,
+   "sites": [
+    {
+     "mine_id": "4402385",
+     "name": "D M Conner Sand Co",
+     "company": "Titan America",
+     "state": "VA",
+     "county": "Augusta",
+     "score": 25.9,
+     "reasons": [
+      {
+       "id": "ramp:4402385:2026Q3",
+       "type": "ramp_up",
+       "text": "Hours up +83% year over year (10 employees)",
+       "date": "2026-09-30",
+       "points": 15.0,
+       "first_flagged": "2026-11-07T17:20:41+00:00"
+      },
+      {
+       "id": "ramp:4402385:2026Q2",
+       "type": "ramp_up",
+       "text": "Hours up +190% year over year (10 employees)",
+       "date": "2026-06-30",
+       "points": 10.9,
+       "first_flagged": "2026-10-05T14:13:10+00:00"
+      }
+     ],
+     "contacts": [
+      "kblack@titanamerica.com",
+      "pmccrady@titanamerica.com",
+      "tburke@titanamerica.com"
+     ]
+    }
+   ],
+   "company_news": [
+    {
+     "id": "cnews:https://ir.titanamerica.com/",
+     "type": "company_news",
+     "text": "Titan America outlines capacity and pit reserve expansion plans at Pennsuco and Roanoke",
+     "date": "2026-12-08",
+     "points": 10.5,
+     "source": "https://ir.titanamerica.com/",
+     "sales_angle": "Reach out to Titan America's operations team at Pennsuco to pitch contract pit expansion, overburden stripping, and specialized mineral recovery services.",
+     "first_flagged": "2026-12-21T19:45:47+00:00"
+    },
+    {
+     "id": "cnews:https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
+     "type": "company_news",
+     "text": "Titan America and Port Tampa Bay open new Berth 218",
+     "date": "2026-12-12",
+     "points": 8.0,
+     "source": "https://megaproject.com/news/cement/titan-america-touts-new-berth-at-port-tampa-bay",
+     "sales_angle": "Connect with Titan America's regional logistics leadership to explore contract material handling, transloading, and bulk aggregate hauling support tied to expanded Florida port throughput.",
+     "first_flagged": "2026-12-12T04:07:25+00:00"
+    },
+    {
+     "id": "cnews:https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M12-9HKNOj7eNuKy8GW3ksT4rzizagxDhUocgilgc9DkHD6qsoVWAY7XQu79zMHQVQE4MjGF_mpER-Xvb_D4GwLrAaq5Mo2h9ELXXaQoz_zmObLElB-SuyywJaRuN5Ecm3DaGzgexUVjR6s4nnwmanFoHdRQNwO7-Msykm2W4tpF6prho5oFjOeWAhRI11PlhQyA3N5ocmZXjHr16C5_VTk8G9sweTg_A1rI2lzWzD_Axl98u7dQANh5",
+     "type": "company_news",
+     "text": "Titan America invests $30M in Pennsylvania fly ash beneficiation facility",
+     "date": "2026-12-08",
+     "points": 3.5,
+     "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9M12-9HKNOj7eNuKy8GW3ksT4rzizagxDhUocgilgc9DkHD6qsoVWAY7XQu79zMHQVQE4MjGF_mpER-Xvb_D4GwLrAaq5Mo2h9ELXXaQoz_zmObLElB-SuyywJaRuN5Ecm3DaGzgexUVjR6s4nnwmanFoHdRQNwO7-Msykm2W4tpF6prho5oFjOeWAhRI11PlhQyA3N5ocmZXjHr16C5_VTk8G9sweTg_A1rI2lzWzD_Axl98u7dQANh5",
+     "sales_angle": "Approach Titan America's project team to offer contract excavation, landfill ash reclamation, and material handling services ahead of the 2027 launch.",
+     "first_flagged": "2026-12-15T07:22:25+00:00"
+    }
+   ],
+   "first_flagged": "2026-10-05T14:13:10+00:00",
+   "latest_signal_at": "2026-12-21T19:45:47+00:00",
+   "is_new": false
+  },
+  {
    "company": "Eagle Materials",
-   "score": 48.1,
+   "score": 46.8,
    "flagged_site_count": 1,
    "sites": [
     {
@@ -1384,14 +1384,14 @@
      "company": "Eagle Materials",
      "state": "WY",
      "county": "Albany",
-     "score": 33.1,
+     "score": 32.4,
      "reasons": [
       {
        "id": "news:https://cementbrief.online/news/profile-mountain-cement-laramie/",
        "type": "news",
        "text": "Eagle Materials advances $430M modernization and capacity expansion at Mountain Cement plant in Laramie",
        "date": "2026-12-16",
-       "points": 17.7,
+       "points": 17.1,
        "source": "https://cementbrief.online/news/profile-mountain-cement-laramie/",
        "sales_angle": "Reach out to Mountain Cement operations to offer contract quarrying, pit development, and limestone haulage services required to support the facility's 50% capacity expansion.",
        "first_flagged": "2026-12-28T20:39:17+00:00"
@@ -1411,7 +1411,7 @@
        "type": "news",
        "text": "Fatal material handling accident at Eagle Materials' Mountain Cement plant",
        "date": "2026-10-22",
-       "points": 2.9,
+       "points": 2.8,
        "source": "https://www.msha.gov/data-reports/fatality-reports/2026/october-22-2026-fatality",
        "sales_angle": "Reach out to Mountain Cement plant operations and safety leadership to offer vetted, MSHA-compliant contract material handling and pit support during ongoing safety reviews and operational stand-downs.",
        "first_flagged": "2026-11-02T20:02:55+00:00"
@@ -1430,7 +1430,7 @@
      "type": "company_news",
      "text": "Eagle Materials subsidiary seeks permit for proposed 106-acre sand and gravel pit in Shawnee, Kansas",
      "date": "2026-12-16",
-     "points": 14.2,
+     "points": 13.7,
      "source": "https://hoodline.com/2026/12/shawnee-neighbors-fight-106-acre-gravel-pit-planned-behind-their-homes/",
      "sales_angle": "Monitor the upcoming Shawnee Planning Commission hearing in January to engage Eagle Materials early on site preparation, overburden stripping, and civil earthworks if the permit moves forward.",
      "first_flagged": "2026-12-21T19:45:47+00:00"
@@ -1442,7 +1442,7 @@
   },
   {
    "company": "CalPortland",
-   "score": 34.0,
+   "score": 33.1,
    "flagged_site_count": 2,
    "sites": [
     {
@@ -1451,14 +1451,14 @@
      "company": "CalPortland",
      "state": "WA",
      "county": "Pierce",
-     "score": 23.3,
+     "score": 22.6,
      "reasons": [
       {
        "id": "news:https://forevergreencouncil.org/court-remands-dupont-gravel-mine-permit/",
        "type": "news",
        "text": "Court remands CalPortland DuPont Pit expansion permit back to city",
        "date": "2026-12-23",
-       "points": 22.3,
+       "points": 21.6,
        "source": "https://forevergreencouncil.org/court-remands-dupont-gravel-mine-permit/",
        "sales_angle": "Connect with CalPortland's Northwest operating leadership to offer contract earthmoving and specialized pit water management solutions that align with revised permit conditions.",
        "first_flagged": "2026-12-28T20:39:17+00:00"
@@ -1496,7 +1496,7 @@
      "company": "CalPortland",
      "state": "CA",
      "county": "San Bernardino",
-     "score": 15.6,
+     "score": 15.4,
      "reasons": [
       {
        "id": "ramp:405907:2026Q2",
@@ -1511,7 +1511,7 @@
        "type": "news",
        "text": "BLM issues decision on CalPortland waterline between Oro Grande plant and Scheerer Quarry",
        "date": "2026-12-02",
-       "points": 7.4,
+       "points": 7.2,
        "source": "https://eplanning.blm.gov/Project-Home/?id=6da959d7-d1e2-f111-84e8-001dd801018a",
        "sales_angle": "Reach out to CalPortland's Victor Valley area operations to explore utility corridor earthworks and ongoing quarry development support across the Scheerer and Oro Grande sites.",
        "first_flagged": "2026-12-07T23:37:46+00:00"
@@ -1550,7 +1550,7 @@
      "type": "company_news",
      "text": "Knife River acquires CalPortland Construction including four Central Coast aggregate sites",
      "date": "2026-12-02",
-     "points": 5.9,
+     "points": 5.8,
      "source": "https://www.pitandquarry.com/knife-river-acquires-calportland-construction/",
      "sales_angle": "Reach out to Knife River's regional leadership during asset transition to pitch contract mining, stripping, and mobile crushing support across the newly acquired aggregate pits.",
      "first_flagged": "2026-12-02T08:43:37+00:00"
@@ -1603,7 +1603,7 @@
   },
   {
    "company": "Quikrete",
-   "score": 8.2,
+   "score": 7.9,
    "flagged_site_count": 0,
    "sites": [],
    "company_news": [
@@ -1612,7 +1612,7 @@
      "type": "company_news",
      "text": "Quikrete acquires Delta Industries expanding ready-mix footprint across Mississippi and Memphis",
      "date": "2026-12-08",
-     "points": 3.6,
+     "points": 3.5,
      "source": "https://www.pitandquarry.com/quikrete-acquires-delta-industries/",
      "sales_angle": "Reach out to Quikrete regional procurement to support increased internal aggregate demand and quarry supply requirements driven by their expanded ready-mix network.",
      "first_flagged": "2026-12-08T22:20:06+00:00"
@@ -1632,20 +1632,10 @@
      "type": "company_news",
      "text": "Quikrete 10-year permit extension appealed in Summit County, Colorado",
      "date": "2026-10-01",
-     "points": 1.2,
+     "points": 1.1,
      "source": "https://www.folbr.org/news/general-news/330-quikrete-10-year-conditional-use-permit-to-be-appealed",
      "sales_angle": "Monitor the permit outcome to engage Quikrete's Colorado operations on contracted pit support and compliance needs if operational constraints are imposed.",
      "first_flagged": "2026-10-12T19:41:24+00:00"
-    },
-    {
-     "id": "cnews:https://www.summitdaily.com/news/silverthorne-quikcrete-asphalt-plant-temporarily-shuts-down-after-historic-flooding-in-pagosa-springs-disrupting-local-construction-projects/",
-     "type": "company_news",
-     "text": "Quikrete temporarily idles Silverthorne plant due to regional gas pipeline disruption",
-     "date": "2026-10-29",
-     "points": 1.0,
-     "source": "https://www.summitdaily.com/news/silverthorne-quikcrete-asphalt-plant-temporarily-shuts-down-after-historic-flooding-in-pagosa-springs-disrupting-local-construction-projects/",
-     "sales_angle": "Check in with regional Colorado operations management on plant restart timing and assess if temporary contract load and haul support will be needed to catch up on production backlogs.",
-     "first_flagged": "2026-10-29T02:01:38+00:00"
     }
    ],
    "first_flagged": "2026-10-12T19:41:24+00:00",
@@ -1654,7 +1644,7 @@
   },
   {
    "company": "Buzzi Unicem",
-   "score": 1.4,
+   "score": 1.3,
    "flagged_site_count": 0,
    "sites": [],
    "company_news": [
@@ -1663,7 +1653,7 @@
      "type": "company_news",
      "text": "Buzzi subsidiary Alamo Concrete acquires Big Town Concrete in Dallas-Fort Worth",
      "date": "2026-10-19",
-     "points": 1.4,
+     "points": 1.3,
      "source": "https://www.buzziunicemusa.com/w/alamo-concrete-expands-its-operations-in-the-dallas/fort-worth-market",
      "sales_angle": "Connect with Buzzi Unicem and Alamo Concrete leadership to explore whether increased downstream ready-mix demand requires increased quarry production or contract overburden stripping at their Texas cement and aggregate operations.",
      "first_flagged": "2026-10-19T16:56:10+00:00"
@@ -1685,14 +1675,14 @@
    "linkedin": "http://www.linkedin.com/in/brandon-lefevre-755976120",
    "sf_id": null,
    "linked_site": "2302619",
-   "score": 27.8,
+   "score": 27.6,
    "reasons": [
     {
      "id": "site:brandon.lefevre@na.crh.com:2302619",
      "type": "site_signal",
      "text": "Best-placed contact for Bushwhacker Quarry (MO) - MSHA status changed to Active",
      "date": "2026-12-01",
-     "points": 27.8,
+     "points": 27.6,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -1710,14 +1700,14 @@
    "linkedin": "http://www.linkedin.com/in/dwayne-boyd-54765656",
    "sf_id": null,
    "linked_site": "2302619",
-   "score": 27.8,
+   "score": 27.6,
    "reasons": [
     {
      "id": "site:dwayne.boyd@na.crh.com:2302619",
      "type": "site_signal",
      "text": "Best-placed contact for Bushwhacker Quarry (MO) - MSHA status changed to Active",
      "date": "2026-12-01",
-     "points": 27.8,
+     "points": 27.6,
      "first_flagged": "2026-11-07T17:20:41+00:00"
     }
    ],
@@ -1735,14 +1725,14 @@
    "linkedin": "http://www.linkedin.com/in/bart-mayer-16ba256",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 21.9,
+   "score": 21.8,
    "reasons": [
     {
      "id": "site:mayerb@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 21.9,
+     "points": 21.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1760,14 +1750,14 @@
    "linkedin": "http://www.linkedin.com/in/greg-wilkerson-22421138",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 21.9,
+   "score": 21.8,
    "reasons": [
     {
      "id": "site:wilkersong@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 21.9,
+     "points": 21.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1785,14 +1775,14 @@
    "linkedin": "http://www.linkedin.com/in/peter-finie-062a0135",
    "sf_id": null,
    "linked_site": "405987",
-   "score": 21.9,
+   "score": 21.8,
    "reasons": [
     {
      "id": "site:finiep@vmcmail.com:405987",
      "type": "site_signal",
      "text": "Best-placed contact for Cupertino Quarry (CA) - MSHA status changed to Active",
      "date": "2026-11-30",
-     "points": 21.9,
+     "points": 21.8,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1810,14 +1800,14 @@
    "linkedin": "http://www.linkedin.com/in/joelgalassini",
    "sf_id": null,
    "linked_site": "2902097",
-   "score": 20.6,
+   "score": 20.3,
    "reasons": [
     {
      "id": "site:joel.galassini@crh.com:2902097",
      "type": "site_signal",
      "text": "Best-placed contact for Bisti Wash Plant (NM) - New site on MSHA record (Active)",
      "date": "2026-12-01",
-     "points": 20.6,
+     "points": 20.3,
      "first_flagged": "2026-12-13T03:50:34+00:00"
     }
    ],
@@ -1835,14 +1825,14 @@
    "linkedin": "http://www.linkedin.com/in/jarmenta",
    "sf_id": null,
    "linked_site": "2902097",
-   "score": 20.6,
+   "score": 20.3,
    "reasons": [
     {
      "id": "site:jose.armenta@apac.com:2902097",
      "type": "site_signal",
      "text": "Best-placed contact for Bisti Wash Plant (NM) - New site on MSHA record (Active)",
      "date": "2026-12-01",
-     "points": 20.6,
+     "points": 20.3,
      "first_flagged": "2026-12-13T03:50:34+00:00"
     }
    ],
@@ -1910,14 +1900,14 @@
    "linkedin": "http://www.linkedin.com/in/frank-tedesco-1127352b5",
    "sf_id": null,
    "linked_site": "3000060",
-   "score": 17.2,
+   "score": 17.1,
    "reasons": [
     {
      "id": "site:frank.tedesco@lehighhanson.com:3000060",
      "type": "site_signal",
      "text": "Best-placed contact for Jamesville Plant (NY) - Hours up +149% year over year (96 employees)",
      "date": "2026-09-30",
-     "points": 17.2,
+     "points": 17.1,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -1935,14 +1925,14 @@
    "linkedin": "http://www.linkedin.com/in/benjamin-bufmack-09aa70101",
    "sf_id": null,
    "linked_site": "4800007",
-   "score": 16.6,
+   "score": 16.2,
    "reasons": [
     {
      "id": "site:bbufmack@eaglematerials.com:4800007",
      "type": "site_signal",
      "text": "Best-placed contact for Mountain Cement Company (WY) - Eagle Materials advances $430M modernization and capacity expansion at Mountain Cement plant in Laramie",
      "date": "2026-12-16",
-     "points": 16.6,
+     "points": 16.2,
      "first_flagged": "2026-11-02T20:02:55+00:00"
     }
    ],
@@ -1960,14 +1950,14 @@
    "linkedin": "http://www.linkedin.com/in/jarrod-huntley-3319b73",
    "sf_id": null,
    "linked_site": "4800007",
-   "score": 16.6,
+   "score": 16.2,
    "reasons": [
     {
      "id": "site:jhuntley@eaglematerials.com:4800007",
      "type": "site_signal",
      "text": "Best-placed contact for Mountain Cement Company (WY) - Eagle Materials advances $430M modernization and capacity expansion at Mountain Cement plant in Laramie",
      "date": "2026-12-16",
-     "points": 16.6,
+     "points": 16.2,
      "first_flagged": "2026-11-02T20:02:55+00:00"
     }
    ],
@@ -1985,14 +1975,14 @@
    "linkedin": "http://www.linkedin.com/in/karl-spiewak-770534111",
    "sf_id": null,
    "linked_site": "4800007",
-   "score": 16.6,
+   "score": 16.2,
    "reasons": [
     {
      "id": "site:kspiewak@eaglematerials.com:4800007",
      "type": "site_signal",
      "text": "Best-placed contact for Mountain Cement Company (WY) - Eagle Materials advances $430M modernization and capacity expansion at Mountain Cement plant in Laramie",
      "date": "2026-12-16",
-     "points": 16.6,
+     "points": 16.2,
      "first_flagged": "2026-11-02T20:02:55+00:00"
     }
    ],
@@ -2085,14 +2075,14 @@
    "linkedin": "http://www.linkedin.com/sales/lead/ACwAAAEIk7UB1WZSEVeDT_BnSS85KO5bHcg_Ifk",
    "sf_id": null,
    "linked_site": "103356",
-   "score": 13.9,
+   "score": 13.8,
    "reasons": [
     {
      "id": "site:tim.gorman@rogersgroupinc.com:103356",
      "type": "site_signal",
      "text": "Best-placed contact for Lacey's Spring (AL) - Hours up +54% year over year (27 employees)",
      "date": "2026-09-30",
-     "points": 13.9,
+     "points": 13.8,
      "first_flagged": "2026-11-30T23:14:47+00:00"
     }
    ],
@@ -2210,14 +2200,14 @@
    "linkedin": "http://www.linkedin.com/in/jaimehill",
    "sf_id": null,
    "linked_site": "2100080",
-   "score": 13.2,
+   "score": 13.0,
    "reasons": [
     {
      "id": "site:jaime.hill@amrize.com:2100080",
      "type": "site_signal",
      "text": "Best-placed contact for Amrize Larson Plant (MN) - Grey Cloud Town Board approves 2027 mining permit for Amrize's Larson Quarry",
      "date": "2026-12-09",
-     "points": 13.2,
+     "points": 13.0,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2235,14 +2225,14 @@
    "linkedin": "http://www.linkedin.com/in/michael-welhouse-11043717",
    "sf_id": null,
    "linked_site": "2100080",
-   "score": 13.2,
+   "score": 13.0,
    "reasons": [
     {
      "id": "site:michael.welhouse@amrize.com:2100080",
      "type": "site_signal",
      "text": "Best-placed contact for Amrize Larson Plant (MN) - Grey Cloud Town Board approves 2027 mining permit for Amrize's Larson Quarry",
      "date": "2026-12-09",
-     "points": 13.2,
+     "points": 13.0,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2335,14 +2325,14 @@
    "linkedin": "http://www.linkedin.com/sales/lead/ACwAAADJqEABIw5NpzR471UP5E2NDu6ENnQIPUQ",
    "sf_id": null,
    "linked_site": "4400081",
-   "score": 12.7,
+   "score": 12.6,
    "reasons": [
     {
      "id": "site:nick.dibartolo@rogersgroupinc.com:4400081",
      "type": "site_signal",
      "text": "Best-placed contact for Flatrock Quarry (VA) - Hours up +51% year over year (13 employees)",
      "date": "2026-09-30",
-     "points": 12.7,
+     "points": 12.6,
      "first_flagged": "2026-10-05T14:13:10+00:00"
     }
    ],
@@ -2360,14 +2350,14 @@
    "linkedin": "http://www.linkedin.com/in/dylan-walters-353bb6a",
    "sf_id": null,
    "linked_site": "901033",
-   "score": 12.6,
+   "score": 12.2,
    "reasons": [
     {
      "id": "site:brynaman@comcast.net:901033",
      "type": "site_signal",
      "text": "Best-placed contact for Sparta Quarry (GA) - Georgia Supreme Court clears Hanson Spur rail line serving Heidelberg Sparta Quarry",
      "date": "2026-12-18",
-     "points": 12.6,
+     "points": 12.2,
      "first_flagged": "2026-12-21T19:45:47+00:00"
     }
    ],
@@ -2423,81 +2413,6 @@
    ],
    "first_flagged": "2026-10-05T14:13:10+00:00",
    "latest_signal_at": "2026-10-05T14:13:10+00:00",
-   "is_new": false
-  },
-  {
-   "email": "aware@calportland.com",
-   "name": "Annette Ware",
-   "title": "Vice President of Operations and Planning",
-   "company": "CalPortland",
-   "tier": "Tier 1",
-   "state": "WA",
-   "linkedin": "http://www.linkedin.com/in/annette-ware-a20401a",
-   "sf_id": null,
-   "linked_site": "4503334",
-   "score": 11.7,
-   "reasons": [
-    {
-     "id": "site:aware@calportland.com:4503334",
-     "type": "site_signal",
-     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
-     "date": "2026-12-23",
-     "points": 11.7,
-     "first_flagged": "2026-12-28T20:39:17+00:00"
-    }
-   ],
-   "first_flagged": "2026-12-28T20:39:17+00:00",
-   "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": false
-  },
-  {
-   "email": "danderson@calportland.com",
-   "name": "Doug Anderson",
-   "title": "Vice President General Manager",
-   "company": "CalPortland",
-   "tier": "Tier 1",
-   "state": "WA",
-   "linkedin": "http://www.linkedin.com/in/doug-anderson-1160a668",
-   "sf_id": null,
-   "linked_site": "4503334",
-   "score": 11.7,
-   "reasons": [
-    {
-     "id": "site:danderson@calportland.com:4503334",
-     "type": "site_signal",
-     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
-     "date": "2026-12-23",
-     "points": 11.7,
-     "first_flagged": "2026-12-28T20:39:17+00:00"
-    }
-   ],
-   "first_flagged": "2026-12-28T20:39:17+00:00",
-   "latest_signal_at": "2026-12-28T20:39:17+00:00",
-   "is_new": false
-  },
-  {
-   "email": "ktanase@calportland.com",
-   "name": "Ken Tanase",
-   "title": "Regional Vice President",
-   "company": "CalPortland",
-   "tier": "Tier 1",
-   "state": "WA",
-   "linkedin": "http://www.linkedin.com/in/ken-tanase-9547932a",
-   "sf_id": null,
-   "linked_site": "4503334",
-   "score": 11.7,
-   "reasons": [
-    {
-     "id": "site:ktanase@calportland.com:4503334",
-     "type": "site_signal",
-     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
-     "date": "2026-12-23",
-     "points": 11.7,
-     "first_flagged": "2026-12-28T20:39:17+00:00"
-    }
-   ],
-   "first_flagged": "2026-12-28T20:39:17+00:00",
-   "latest_signal_at": "2026-12-28T20:39:17+00:00",
    "is_new": false
   },
   {
@@ -2573,6 +2488,81 @@
    ],
    "first_flagged": "2026-11-07T17:20:41+00:00",
    "latest_signal_at": "2026-11-07T17:20:41+00:00",
+   "is_new": false
+  },
+  {
+   "email": "aware@calportland.com",
+   "name": "Annette Ware",
+   "title": "Vice President of Operations and Planning",
+   "company": "CalPortland",
+   "tier": "Tier 1",
+   "state": "WA",
+   "linkedin": "http://www.linkedin.com/in/annette-ware-a20401a",
+   "sf_id": null,
+   "linked_site": "4503334",
+   "score": 11.3,
+   "reasons": [
+    {
+     "id": "site:aware@calportland.com:4503334",
+     "type": "site_signal",
+     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
+     "date": "2026-12-23",
+     "points": 11.3,
+     "first_flagged": "2026-12-28T20:39:17+00:00"
+    }
+   ],
+   "first_flagged": "2026-12-28T20:39:17+00:00",
+   "latest_signal_at": "2026-12-28T20:39:17+00:00",
+   "is_new": false
+  },
+  {
+   "email": "danderson@calportland.com",
+   "name": "Doug Anderson",
+   "title": "Vice President General Manager",
+   "company": "CalPortland",
+   "tier": "Tier 1",
+   "state": "WA",
+   "linkedin": "http://www.linkedin.com/in/doug-anderson-1160a668",
+   "sf_id": null,
+   "linked_site": "4503334",
+   "score": 11.3,
+   "reasons": [
+    {
+     "id": "site:danderson@calportland.com:4503334",
+     "type": "site_signal",
+     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
+     "date": "2026-12-23",
+     "points": 11.3,
+     "first_flagged": "2026-12-28T20:39:17+00:00"
+    }
+   ],
+   "first_flagged": "2026-12-28T20:39:17+00:00",
+   "latest_signal_at": "2026-12-28T20:39:17+00:00",
+   "is_new": false
+  },
+  {
+   "email": "ktanase@calportland.com",
+   "name": "Ken Tanase",
+   "title": "Regional Vice President",
+   "company": "CalPortland",
+   "tier": "Tier 1",
+   "state": "WA",
+   "linkedin": "http://www.linkedin.com/in/ken-tanase-9547932a",
+   "sf_id": null,
+   "linked_site": "4503334",
+   "score": 11.3,
+   "reasons": [
+    {
+     "id": "site:ktanase@calportland.com:4503334",
+     "type": "site_signal",
+     "text": "Best-placed contact for Dupont Pit (WA) - Court remands CalPortland DuPont Pit expansion permit back to city",
+     "date": "2026-12-23",
+     "points": 11.3,
+     "first_flagged": "2026-12-28T20:39:17+00:00"
+    }
+   ],
+   "first_flagged": "2026-12-28T20:39:17+00:00",
+   "latest_signal_at": "2026-12-28T20:39:17+00:00",
    "is_new": false
   },
   {
